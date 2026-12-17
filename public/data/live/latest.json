@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:55:22.839Z",
+  "generatedAt": "2026-12-17T07:14:23.334Z",
   "semantics": {
     "live": "Freshly polled public-source observations, not a claim of real-time banking or treasury telemetry.",
     "amount": "Amounts are included only when parsed with sufficient confidence from the primary source.",
@@ -8,9 +8,9 @@
   },
   "summary": {
     "sensors": 10,
-    "healthySensors": 7,
-    "records": 25,
-    "reconciledLinks": 0
+    "healthySensors": 9,
+    "records": 71,
+    "reconciledLinks": 1
   },
   "sensors": [
     {
@@ -21,7 +21,7 @@
       "kind": "accounts",
       "sourceUrl": "https://cga.nic.in/MonthlyReport/Published/4/2026-2027.aspx",
       "expectedFreshness": "monthly publication, polled hourly",
-      "fetchedAt": "2026-12-17T00:54:40.954Z",
+      "fetchedAt": "2026-12-17T07:13:43.391Z",
       "ok": true,
       "recordCount": 6,
       "error": null
@@ -34,7 +34,7 @@
       "kind": "sanctions",
       "sourceUrl": "https://pfms.nic.in/",
       "expectedFreshness": "source dependent, availability checked hourly",
-      "fetchedAt": "2026-12-17T00:54:40.970Z",
+      "fetchedAt": "2026-12-17T07:13:43.403Z",
       "ok": false,
       "recordCount": 0,
       "error": "fetch failed"
@@ -47,10 +47,10 @@
       "kind": "procurement",
       "sourceUrl": "https://www.eprocure.gov.in/epublish/app?service=home",
       "expectedFreshness": "latest tenders published about every 15 minutes; polled hourly",
-      "fetchedAt": "2026-12-17T00:54:40.972Z",
-      "ok": false,
-      "recordCount": 0,
-      "error": "500 Internal Server Error from https://www.eprocure.gov.in/epublish/app?service=home"
+      "fetchedAt": "2026-12-17T07:13:43.404Z",
+      "ok": true,
+      "recordCount": 46,
+      "error": null
     },
     {
       "id": "gem-bids",
@@ -60,7 +60,7 @@
       "kind": "procurement",
       "sourceUrl": "https://bidplus-global.gem.gov.in/",
       "expectedFreshness": "near-publication, polled hourly",
-      "fetchedAt": "2026-12-17T00:54:40.973Z",
+      "fetchedAt": "2026-12-17T07:13:43.405Z",
       "ok": true,
       "recordCount": 0,
       "error": null
@@ -73,7 +73,7 @@
       "kind": "audit",
       "sourceUrl": "https://cag.gov.in/en/audit-report",
       "expectedFreshness": "publication driven, polled hourly",
-      "fetchedAt": "2026-12-17T00:54:40.974Z",
+      "fetchedAt": "2026-12-17T07:13:43.406Z",
       "ok": true,
       "recordCount": 10,
       "error": null
@@ -86,7 +86,7 @@
       "kind": "procurement",
       "sourceUrl": "https://portal.mcgm.gov.in/irj/portal/anonymous/qltendersswm_new",
       "expectedFreshness": "publication driven, polled hourly",
-      "fetchedAt": "2026-12-17T00:54:40.978Z",
+      "fetchedAt": "2026-12-17T07:13:43.408Z",
       "ok": true,
       "recordCount": 1,
       "error": null
@@ -99,7 +99,7 @@
       "kind": "budget",
       "sourceUrl": "https://finance.maharashtra.gov.in/en/document-category/program-budget-2026-27-part-1/",
       "expectedFreshness": "publication driven, polled hourly",
-      "fetchedAt": "2026-12-17T00:55:14.723Z",
+      "fetchedAt": "2026-12-17T07:14:17.162Z",
       "ok": true,
       "recordCount": 7,
       "error": null
@@ -112,7 +112,7 @@
       "kind": "budget",
       "sourceUrl": "https://www.mcgm.gov.in/irj/portal/anonymous?NavigationTarget=navurl%3A%2F%2Ff3befed572b418f7e1e2a087db58f448",
       "expectedFreshness": "publication driven, polled hourly",
-      "fetchedAt": "2026-12-17T00:55:14.722Z",
+      "fetchedAt": "2026-12-17T07:14:17.161Z",
       "ok": true,
       "recordCount": 0,
       "error": "Official BMC FY 2026-27 Standing Committee PDF was reachable, but neither table nor strict text parsing produced a work row. No rows were guessed."
@@ -125,10 +125,10 @@
       "kind": "procurement",
       "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=ResultOfTenders&service=page",
       "expectedFreshness": "publication driven, availability checked hourly",
-      "fetchedAt": "2026-12-17T00:55:14.724Z",
-      "ok": false,
+      "fetchedAt": "2026-12-17T07:14:17.163Z",
+      "ok": true,
       "recordCount": 0,
-      "error": "500 Internal Server Error from https://www.eprocure.gov.in/epublish/app?page=ResultOfTenders&service=page"
+      "error": "CPPP award surface is reachable, but the ungated response contains no strict AOC result rows. Search/captcha-gated awards are not fabricated."
     },
     {
       "id": "union-output-outcomes",
@@ -138,7 +138,7 @@
       "kind": "outcome",
       "sourceUrl": "https://www.indiabudget.gov.in/doc/OutcomeBudgetE2026_2027.pdf",
       "expectedFreshness": "budget-year framework, availability checked hourly",
-      "fetchedAt": "2026-12-17T00:55:14.725Z",
+      "fetchedAt": "2026-12-17T07:14:17.164Z",
       "ok": true,
       "recordCount": 1,
       "error": null
@@ -154,8 +154,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 22004850000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹22,00,485 crore; FY budget estimate ₹41,25,494 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -172,8 +172,8 @@
           "(50.9%)"
         ]
       },
-      "observedAt": "2026-12-17T00:54:49.212Z",
-      "evidenceHash": "0a42a96acc9ed15b25e2e57538b41cf00061afd88b49176b2113950603406f6d"
+      "observedAt": "2026-12-17T07:13:51.485Z",
+      "evidenceHash": "f7f65809ce422f35479fd263f90a10a51ac38e03ffd78d27f099d4a2a4786ad9"
     },
     {
       "externalKey": "cga-monthly-accounts:interest-payments:10:2026-2027",
@@ -184,8 +184,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 7498140000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹7,49,814 crore; FY budget estimate ₹14,03,972 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -202,8 +202,8 @@
           "(52.8%)"
         ]
       },
-      "observedAt": "2026-12-17T00:54:49.212Z",
-      "evidenceHash": "5006625f97e56df9897f4d8e718afb389104d640a86886d90afbe273be3b64c3"
+      "observedAt": "2026-12-17T07:13:51.485Z",
+      "evidenceHash": "4d423eaada0ea77074bf94d6bd54900cb6db361102b25d32725edfd0106866e9"
     },
     {
       "externalKey": "cga-monthly-accounts:capital-expenditure:10:2026-2027",
@@ -214,8 +214,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 7049300000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹7,04,930 crore; FY budget estimate ₹12,21,821 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -232,8 +232,8 @@
           "(55.1%)"
         ]
       },
-      "observedAt": "2026-12-17T00:54:49.213Z",
-      "evidenceHash": "0e1956d92b2253956ad2ac7a815cd0967a876affbe430ea6a551199e0108db83"
+      "observedAt": "2026-12-17T07:13:51.485Z",
+      "evidenceHash": "4ce408764310c191f4b1cabbb2e17482a92c8590bd70bdfda708e6d1c6a44fc1"
     },
     {
       "externalKey": "cga-monthly-accounts:loans-disbursed:10:2026-2027",
@@ -244,8 +244,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 1571960000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹1,57,196 crore; FY budget estimate ₹2,78,780 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -262,8 +262,8 @@
           "(54.1%)"
         ]
       },
-      "observedAt": "2026-12-17T00:54:49.213Z",
-      "evidenceHash": "7aa7a96c25d6edbdeb1d76fb9df83f81d9e8103448f16b814cca61cba4408ed9"
+      "observedAt": "2026-12-17T07:13:51.485Z",
+      "evidenceHash": "710fc38564568941d32ee8ea6cd35a5a8b0c9715fcdb5f00d793b1ecab1d22ee"
     },
     {
       "externalKey": "cga-monthly-accounts:total-expenditure:10:2026-2027",
@@ -274,8 +274,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 29054150000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹29,05,415 crore; FY budget estimate ₹53,47,315 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -293,8 +293,8 @@
           "(51.8%)"
         ]
       },
-      "observedAt": "2026-12-17T00:54:49.213Z",
-      "evidenceHash": "1795b3d70805426041c2d9db96c257933b30047c1d5a23237c3586efe608b209"
+      "observedAt": "2026-12-17T07:13:51.486Z",
+      "evidenceHash": "9076096654d6d66103445d6b285a8f96b4f4ed4a4d10608820d884b782a377af"
     },
     {
       "externalKey": "cga-monthly-accounts:major-subsidies:10:2026-2027",
@@ -305,8 +305,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 2523048500000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2048436668",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=13869860",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹2,52,304.85 crore; FY budget estimate ₹4,10,512.51 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -323,8 +323,1334 @@
           "(64%)"
         ]
       },
-      "observedAt": "2026-12-17T00:54:49.215Z",
-      "evidenceHash": "9aad5e90ec2746c0925bbc7d2722fe5b2de7fb569d77d4dedf5bed9df60b1efa"
+      "observedAt": "2026-12-17T07:13:51.487Z",
+      "evidenceHash": "c0d1908fbb26f0f1082eddba964a72d9a3d9383a4ba38fd24ad0c7bd3629c865"
+    },
+    {
+      "externalKey": "cppp-procurement:screen-reader-access-17-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards-epublishing-system,-government-of-india:screen-reader-access-17-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards-epublishing-system,-government-of-india",
+      "sensorId": "cppp-procurement",
+      "title": "Screen Reader Access 17-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards ePublishing System, Government of India",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=WebScreenReaderAccess&service=page",
+      "tenderReference": "Screen Reader Access 17-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards ePublishing System, Government of India",
+      "geographicPrecision": "unknown",
+      "note": "Screen Reader Access |  |  | 17-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards | 17-Dec-2026 | Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards |  |  |  |  | ePublishing System, Government of India |  | ePublishing System, Government of India",
+      "raw": {
+        "cells": [
+          "Screen Reader Access 17-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards ePublishing System, Government of India",
+          "Screen Reader Access",
+          "Screen Reader Access",
+          "",
+          "",
+          "17-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+          "17-Dec-2026",
+          "Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+          "",
+          "",
+          "",
+          "",
+          "ePublishing System, Government of India",
+          "",
+          "ePublishing System, Government of India"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.969Z",
+      "evidenceHash": "fda3dbe552e0844f14ef4e469f4ba3e10eafd3a6c8c077c6f910c278c845927c"
+    },
+    {
+      "externalKey": "cppp-procurement:screen-reader-access:screen-reader-access",
+      "sensorId": "cppp-procurement",
+      "title": "Screen Reader Access",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=WebScreenReaderAccess&service=page",
+      "tenderReference": "Screen Reader Access",
+      "geographicPrecision": "unknown",
+      "raw": {
+        "cells": [
+          "Screen Reader Access",
+          "Screen Reader Access"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.969Z",
+      "evidenceHash": "8f2adf264a16fc96fbccbdd4d24b8e495969b728600b27332c2a99041164e7c3"
+    },
+    {
+      "externalKey": "cppp-procurement:17-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards:17-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards",
+      "sensorId": "cppp-procurement",
+      "title": "17-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FrontEndAdvancedSearch&service=page",
+      "tenderReference": "17-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+      "geographicPrecision": "unknown",
+      "note": "Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards |  |  |  | ",
+      "raw": {
+        "cells": [
+          "17-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+          "17-Dec-2026",
+          "Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.970Z",
+      "evidenceHash": "80c9ea8a63879d4497054cbacc919732767c07d18453811d513950945f206286"
+    },
+    {
+      "externalKey": "cppp-procurement:search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards:17-dec-2026",
+      "sensorId": "cppp-procurement",
+      "title": "17-Dec-2026",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FrontEndAdvancedSearch&service=page",
+      "tenderReference": "Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+      "geographicPrecision": "unknown",
+      "note": " |  |  | ",
+      "raw": {
+        "cells": [
+          "17-Dec-2026",
+          "Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.970Z",
+      "evidenceHash": "f68c9a4031947da2879f34c8b37bd619e291d333f2783a0fc436221b6cac9425"
+    },
+    {
+      "externalKey": "cppp-procurement:epublishing-system,-government-of-india",
+      "sensorId": "cppp-procurement",
+      "title": "ePublishing System, Government of India",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?service=home",
+      "geographicPrecision": "unknown",
+      "note": "ePublishing System, Government of India",
+      "raw": {
+        "cells": [
+          "ePublishing System, Government of India",
+          "",
+          "ePublishing System, Government of India"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.970Z",
+      "evidenceHash": "53d002b6742259dac1f5ba78a5ce4dab875bd03e5335b507ca6aacf66edc3053"
+    },
+    {
+      "externalKey": "cppp-procurement:epublishing-system,-government-of-india:epublishing-system,-government-of-india",
+      "sensorId": "cppp-procurement",
+      "title": "ePublishing System, Government of India",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?service=home",
+      "tenderReference": "ePublishing System, Government of India",
+      "geographicPrecision": "unknown",
+      "raw": {
+        "cells": [
+          "",
+          "ePublishing System, Government of India"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.970Z",
+      "evidenceHash": "5cd6d9114f07f26487a65c03f7b403d2f3752b3cad61311428529cd1b872e594"
+    },
+    {
+      "externalKey": "cppp-procurement://-script-to-view-document-in-popup-function-popup(mylink,-windowname)-{-if-(!-window.focus)return-true;-var-href;-if-(typeof(mylink)-==-'string')-href=mylink;-else-href=mylink.href;-window.open(href,-\"popup\",-'location=no,-scrollbars=yes,-toolbar=no,-width=700,-height=550,-directories=no,-menubar=no,-resizable=yes,-status=no,-titlebar=yes');-return-false;-}-mis-reports-tenders-by-location-tenders-by-classification-tenders-in-archive-cancelled/retendered-downloads-debarment-list-announcements-recognitions-site-compatibility-related-links://-script-to-view-document-in-popup-function-popup(mylink,-windowname)-{-if-(!-window.focus)return-true;-var-href;-if-(typeof(mylink)-==-'string')-href=mylink;-else-href=mylink.href;-window.open(href,-\"popup\",-'location=no,-scrollbars=yes,-toolbar=no,-width=700,-height=550,-directories=no,-menubar=no,-resizable=yes,-status=no,-titlebar=yes');-return-false;-}-mis-reports-tenders-by-location-tenders-by-classification-tenders-in-archive-cancelled/retendered-downloads-debarment-list-announcements-recognitions-site-compatibility-related-links",
+      "sensorId": "cppp-procurement",
+      "title": "// Script to view document in popup function popup(mylink, windowname) { if (! window.focus)return true; var href; if (typeof(mylink) == 'string') href=mylink; else href=mylink.href; window.open(href, \"Popup\", 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes'); return false; } MIS Reports Tenders by Location Tenders by Classification Tenders in Archive Cancelled/Retendered Downloads Debarment List Announcements Re",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://gepnicreports.gov.in/eprocreports/epub",
+      "tenderReference": "// Script to view document in popup function popup(mylink, windowname) { if (! window.focus)return true; var href; if (typeof(mylink) == 'string') href=mylink; else href=mylink.href; window.open(href, \"Popup\", 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes'); return false; } MIS Reports Tenders by Location Tenders by Classification Tenders in Archive Cancelled/Retendered Downloads Debarment List Announcements Recognitions Site compatibility Related Links",
+      "geographicPrecision": "unknown",
+      "note": "MIS Reports Tenders by Location Tenders by Classification Tenders in Archive Cancelled/Retendered Downloads Debarment List Announcements Recognitions Site compatibility Related Links | MIS Reports |  | Tenders by Location |  | Tenders by Classification |  | Tenders in Archive |  | Cancelled/Retendered |  | Downloads |  | Debarment List |  | Announcements |  | Recognitions |  | Site compatibility |  | Related Links |  |  |  |  |  |  |  |  |  |  | var delayTime=500; var marqueeSpeed=1; var pauseTime=1 ; var copySpeed=marqueeSpeed; var pauseSpeed=(pauseTime==0)? copySpeed: 0; var actualHeight=''; function ScrollMarquee() { if (parseInt(crossMarquee.style.top)>(actualHeight*(-1)+8)) crossMarquee.style.top=parseInt(crossMarquee.style.top)-copySpeed+\"px\" ; else crossMarquee.style.top=parseInt(marqueeheight)+8+\"px\"; } function InitializeMarquee() { crossMarquee=document.getElementById(\"vmarquee\"); crossMarquee.style.top=0; marqueeheight=document.getElementById(\"marqueecontainer\").offsetHeight; actualHeight=crossMarquee.offsetHeight; if (window.opera || navigator.userAgent.indexOf(\"Netscape/7\")!=-1) { crossMarquee.style.height=marqueeheight+\"px\"; crossMarquee.style.overflow=\"scroll\"; return; } setTimeout('lefttime=setInterval(\"ScrollMarquee()\",30)', delayTime); } if (window.addEventListener) window.addEventListener(\"load\", InitializeMarquee, false); else if (window.attachEvent) window.attachEvent(\"onload\", InitializeMarquee); else if (document.getElementById) window.onload=InitializeMarquee; // Corrigendum var delayTime1=500; var marqueeSpeed1=1; var pauseTime1=1 ; var copySpeed1=marqueeSpeed1; var pauseSpeed1=(pauseTime1==0)? copySpeed1: 0; var actualHeight1=''; function ScrollMarquee1() { if (parseInt(crossMarquee1.style.top)>(actualHeight1*(-1)+8)) crossMarquee1.style.top=parseInt(crossMarquee1.style.top)-copySpeed1+\"px\" ; else crossMarquee1.style.top=parseInt(marqueeheight1)+8+\"px\"; } function InitializeMarquee1() { crossMarquee1=document.getElementById(\"vmarquee1\"); crossMarquee1.style.top=0; marqueeheight1=document.getElementById(\"marqueecontainer1\").offsetHeight; actualHeight1=crossMarquee1.offsetHeight ; if (window.opera || navigator.userAgent.indexOf(\"Netscape/7\")!=-1) { crossMarquee1.style.height=marqueeheight1+\"px\"; crossMarquee1.style.overflow=\"scroll\"; return; } setTimeout('lefttime=setInterval(\"ScrollMarquee1()\",30)', delayTime1); } if (window.addEventListener) window.addEventListener(\"load\", InitializeMarquee1, false); else if (window.attachEvent) window.attachEvent(\"onload\", InitializeMarquee1); else if (document.getElementById) window.onload=InitializeMarquee1; // Corrigendum var delayTime2=500; var marqueeSpeed2=1; var pauseTime2=1 ; var copySpeed2=marqueeSpeed2; var pauseSpeed2=(pauseTime2==0)? copySpeed2: 0; var actualHeight2=''; function ScrollMarquee2() { if (parseInt(crossMarquee2.style.top)>(actualHeight2*(-1)+8)) crossMarquee2.style.top=parseInt(crossMarquee2.style.top)-copySpeed2+\"px\" ; else crossMarquee2.style.top=parseInt(marqueeheight2)+8+\"px\"; } function InitializeMarquee2() { crossMarquee2=document.getElementById(\"vmarquee2\"); crossMarquee2.style.top=0; marqueeheight2=document.getElementById(\"marqueecontainer2\").offsetHeight; actualHeight2=crossMarquee2.offsetHeight ; if (window.opera || navigator.userAgent.indexOf(\"Netscape/7\")!=-1) { crossMarquee2.style.height=marqueeheight2+\"px\"; crossMarquee2.style.overflow=\"scroll\"; return; } setTimeout('lefttime=setInterval(\"ScrollMarquee2()\",30)', delayTime2); } if (window.addEventListener) window.addEventListener(\"load\", InitializeMarquee2, false); else if (window.attachEvent) window.attachEvent(\"onload\", InitializeMarquee2); else if (document.getElementById) window.onload=InitializeMarquee2; // Corrigendum var delayTime3=500; var marqueeSpeed3=1; var pauseTime3=1 ; var copySpeed3=marqueeSpeed3; var pauseSpeed3=(pauseTime3==0)? copySpeed3: 0; var actualHeight3=''; function ScrollMarquee3() { if (parseInt(crossMarquee3.style.top)>(actualHeight3*(-1)+8)) crossMarquee3.style.top=parseInt(crossMarquee3.style.top)-copySpeed3+\"px\" ; else crossMarquee3.style.top=parseInt(marqueeheight3)+8+\"px\"; } function InitializeMarquee3() { crossMarquee3=document.getElementById(\"vmarquee3\"); crossMarquee3.style.top=0; marqueeheight3=document.getElementById(\"marqueecontainer3\").offsetHeight; actualHeight3=crossMarquee3.offsetHeight ; if (window.opera || navigator.userAgent.indexOf(\"Netscape/7\")!=-1) { crossMarquee3.style.height=marqueeheight3+\"px\"; crossMarquee3.style.overflow=\"scroll\"; return; } setTimeout('lefttime=setInterval(\"ScrollMarquee3()\",30)', delayTime3); } if (window.addEventListener) window.addEventListener(\"load\", InitializeMarquee3, false); else if (window.attachEvent) window.attachEvent(\"onload\", InitializeMarquee3); else if (document.getElementById) window.onload=InitializeMarquee3; $(document).ready(function() { loadnicci('ContentNicci', 'vDOWF0A7F0DUpjzp'); }); ePublishing System The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode. Tender Title Reference No Closing Date Bid Opening Date 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM Latest Tenders updates every 15 mins. More... Corrigendum Title Reference No Closing Date Bid Opening Date 1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM Latest Corrigendum updates every 15 mins. More... Certifying Agency | ePublishing System The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode. | ePublishing System | The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode. |  | Tender Title Reference No Closing Date Bid Opening Date 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM Latest Tenders updates every 15 mins. More... Corrigendum Title Reference No Closing Date Bid Opening Date 1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM Latest Corrigendum updates every 15 mins. More... |  |  | Tender Title Reference No Closing Date Bid Opening Date 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM Latest Tenders updates every 15 mins. More... | Tender Title Reference No Closing Date Bid Opening Date 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM Latest Tenders updates every 15 mins. More... | Tender Title | Reference No | Closing Date | Bid Opening Date | 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM | 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery | SVNIT-CPPP-178/Garden/2026-27 | 29-Dec-2026 05:00 PM | 30-Dec-2026 12:30 PM | 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT | 2026/IRCTC/WCB/06/M3/ DECEMBER/06 | 17-Dec-2026 12:00 PM | 17-Dec-2026 12:15 PM | 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA | BD/CGD/26-27/SCM/06 | 08-Jan-2027 05:00 PM | 08-Jan-2027 05:00 PM | 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. | URSC/PR/IS2026000278 01 | 01-Jan-2027 02:30 PM | 01-Jan-2027 03:00 PM | 5. Realization of Assembly fixtures and Tools for Landing Leg | VS202600410701 | 29-Dec-2026 02:00 PM | 29-Dec-2026 02:10 PM | 6. TENDER | pndroekm | 07-Jan-2027 04:00 PM | 07-Jan-2027 04:15 PM | 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM | 288/2026-27 | 31-Dec-2026 03:00 PM | 31-Dec-2026 03:30 PM | 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION | ADOOR M C ROAD ELECTRICAL 288/26-27 | 31-Dec-2026 03:00 PM | 31-Dec-2026 03:30 PM | 9. TENDER | pndroekm | 07-Jan-2027 04:00 PM | 07-Jan-2027 04:15 PM | 10. TENDER | pndroekm | 07-Jan-2027 04:00 PM | 07-Jan-2027 04:15 PM | Latest Tenders updates every 15 mins. | More... |  |  | Corrigendum Title Reference No Closing Date Bid Opening Date 1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM Latest Corrigendum updates every 15 mins. More... | Corrigendum Title Reference No Closing Date Bid Opening Date 1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM Latest Corrigendum updates every 15 mins. More... | Corrigendum Title | Reference No | Closing Date | Bid Opening Date | 1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM | 1. Due date extension-vii | PE-299 | 04-Jan-2027 04:00 PM | 07-Jan-2027 04:00 PM | 2. Date Extension | HO Contracts BE Pkg 06 Enabling 2026 340 | 29-Dec-2026 03:00 PM | 29-Dec-2026 03:30 PM | 3. Prebid Clarifications and Bid Extension | HO Contracts BE Pkg 06 Enabling 2026 340 | 29-Dec-2026 03:00 PM | 29-Dec-2026 03:30 PM | 4. 1st extension | WE-456 | 15-Jan-2027 04:00 PM | 18-Jan-2027 05:30 PM | 5. Price Bid Format has been Updated | 3000015635 | 30-Dec-2026 01:00 PM | 30-Dec-2026 04:00 PM | 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) | TM(M)/0025/DODY/ELL Cranes | 01-Feb-2027 12:00 PM | 01-Feb-2027 03:00 PM | 7. Bid Validity has been updated as per tender terms and conditions. | 3000015591 | 18-Dec-2026 01:00 PM | 18-Dec-2026 04:00 PM | 8. Due date extended till 04.01.2027 and changes in the technical specification | RFQ 3600003136 | 04-Jan-2027 01:00 PM | 04-Jan-2027 04:00 PM | 9. CORRIGENDUM NO. 02 | CSL/CKSRU/TEN/718/2026-27 | 21-Dec-2026 04:00 PM | 21-Dec-2026 04:30 PM | 10. EMD | HIN-JM-02011/1/2020-Accounts | 18-Dec-2026 04:00 PM | 18-Dec-2026 05:00 PM | Latest Corrigendum updates every 15 mins. | More... |  | Certifying Agency | Certifying Agency |  |  | function formSubmit(){ var F = document.getElementById(\"WebRightMenuNoDSC_0\"); if(F.CaptchaText.value == \"\" && F.UserName.value == \"\") { alert(\"Please enter all the fields\"); return false; } if(F.CaptchaText.value == \"\") { alert(\"Captcha cannot be blank.\"); return false; } if(F.CaptchaText.value.length != 6) { alert(\"Please enter valid captcha\"); F.CaptchaText.value = \"\"; F.CaptchaText.focus(); return false; } if(F.UserName.value == \"\") { alert(\"Login id cannot be blank.\"); return false; } var atpos=F.UserName.value.indexOf(\"@\"); if(F.UserName.value != \"\" && atpos<1) { alert(\"Please enter valid Login ID \"); F.UserName.value = \"\"; return false; } } <a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer document.getElementById(\"login\").style.display='block'; var all = document.getElementsByClassName(\"Clickhere\"); for (var i = 0; i < all.length; i++) { all[i].style.display = 'block'; } Search with ID/Title/Reference no Advanced Search FAQ Feedback | function formSubmit(){ var F = document.getElementById(\"WebRightMenuNoDSC_0\"); if(F.CaptchaText.value == \"\" && F.UserName.value == \"\") { alert(\"Please enter all the fields\"); return false; } if(F.CaptchaText.value == \"\") { alert(\"Captcha cannot be blank.\"); return false; } if(F.CaptchaText.value.length != 6) { alert(\"Please enter valid captcha\"); F.CaptchaText.value = \"\"; F.CaptchaText.focus(); return false; } if(F.UserName.value == \"\") { alert(\"Login id cannot be blank.\"); return false; } var atpos=F.UserName.value.indexOf(\"@\"); if(F.UserName.value != \"\" && atpos<1) { alert(\"Please enter valid Login ID \"); F.UserName.value = \"\"; return false; } } <a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer document.getElementById(\"login\").style.display='block'; var all = document.getElementsByClassName(\"Clickhere\"); for (var i = 0; i < all.length; i++) { all[i].style.display = 'block'; } | <a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer | <a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer | <a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> | Find My Nodal Officer | Search with ID/Title/Reference no | Advanced Search |  | Advanced Search | Advanced Search |  |  |  | Advanced Search | FAQ Feedback | FAQ Feedback | FAQ Feedback",
+      "raw": {
+        "cells": [
+          "// Script to view document in popup function popup(mylink, windowname) { if (! window.focus)return true; var href; if (typeof(mylink) == 'string') href=mylink; else href=mylink.href; window.open(href, \"Popup\", 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes'); return false; } MIS Reports Tenders by Location Tenders by Classification Tenders in Archive Cancelled/Retendered Downloads Debarment List Announcements Recognitions Site compatibility Related Links",
+          "",
+          "MIS Reports Tenders by Location Tenders by Classification Tenders in Archive Cancelled/Retendered Downloads Debarment List Announcements Recognitions Site compatibility Related Links",
+          "MIS Reports",
+          "",
+          "Tenders by Location",
+          "",
+          "Tenders by Classification",
+          "",
+          "Tenders in Archive",
+          "",
+          "Cancelled/Retendered",
+          "",
+          "Downloads",
+          "",
+          "Debarment List",
+          "",
+          "Announcements",
+          "",
+          "Recognitions",
+          "",
+          "Site compatibility",
+          "",
+          "Related Links",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "var delayTime=500; var marqueeSpeed=1; var pauseTime=1 ; var copySpeed=marqueeSpeed; var pauseSpeed=(pauseTime==0)? copySpeed: 0; var actualHeight=''; function ScrollMarquee() { if (parseInt(crossMarquee.style.top)>(actualHeight*(-1)+8)) crossMarquee.style.top=parseInt(crossMarquee.style.top)-copySpeed+\"px\" ; else crossMarquee.style.top=parseInt(marqueeheight)+8+\"px\"; } function InitializeMarquee() { crossMarquee=document.getElementById(\"vmarquee\"); crossMarquee.style.top=0; marqueeheight=document.getElementById(\"marqueecontainer\").offsetHeight; actualHeight=crossMarquee.offsetHeight; if (window.opera || navigator.userAgent.indexOf(\"Netscape/7\")!=-1) { crossMarquee.style.height=marqueeheight+\"px\"; crossMarquee.style.overflow=\"scroll\"; return; } setTimeout('lefttime=setInterval(\"ScrollMarquee()\",30)', delayTime); } if (window.addEventListener) window.addEventListener(\"load\", InitializeMarquee, false); else if (window.attachEvent) window.attachEvent(\"onload\", InitializeMarquee); else if (document.getElementById) window.onload=InitializeMarquee; // Corrigendum var delayTime1=500; var marqueeSpeed1=1; var pauseTime1=1 ; var copySpeed1=marqueeSpeed1; var pauseSpeed1=(pauseTime1==0)? copySpeed1: 0; var actualHeight1=''; function ScrollMarquee1() { if (parseInt(crossMarquee1.style.top)>(actualHeight1*(-1)+8)) crossMarquee1.style.top=parseInt(crossMarquee1.style.top)-copySpeed1+\"px\" ; else crossMarquee1.style.top=parseInt(marqueeheight1)+8+\"px\"; } function InitializeMarquee1() { crossMarquee1=document.getElementById(\"vmarquee1\"); crossMarquee1.style.top=0; marqueeheight1=document.getElementById(\"marqueecontainer1\").offsetHeight; actualHeight1=crossMarquee1.offsetHeight ; if (window.opera || navigator.userAgent.indexOf(\"Netscape/7\")!=-1) { crossMarquee1.style.height=marqueeheight1+\"px\"; crossMarquee1.style.overflow=\"scroll\"; return; } setTimeout('lefttime=setInterval(\"ScrollMarquee1()\",30)', delayTime1); } if (window.addEventListener) window.addEventListener(\"load\", InitializeMarquee1, false); else if (window.attachEvent) window.attachEvent(\"onload\", InitializeMarquee1); else if (document.getElementById) window.onload=InitializeMarquee1; // Corrigendum var delayTime2=500; var marqueeSpeed2=1; var pauseTime2=1 ; var copySpeed2=marqueeSpeed2; var pauseSpeed2=(pauseTime2==0)? copySpeed2: 0; var actualHeight2=''; function ScrollMarquee2() { if (parseInt(crossMarquee2.style.top)>(actualHeight2*(-1)+8)) crossMarquee2.style.top=parseInt(crossMarquee2.style.top)-copySpeed2+\"px\" ; else crossMarquee2.style.top=parseInt(marqueeheight2)+8+\"px\"; } function InitializeMarquee2() { crossMarquee2=document.getElementById(\"vmarquee2\"); crossMarquee2.style.top=0; marqueeheight2=document.getElementById(\"marqueecontainer2\").offsetHeight; actualHeight2=crossMarquee2.offsetHeight ; if (window.opera || navigator.userAgent.indexOf(\"Netscape/7\")!=-1) { crossMarquee2.style.height=marqueeheight2+\"px\"; crossMarquee2.style.overflow=\"scroll\"; return; } setTimeout('lefttime=setInterval(\"ScrollMarquee2()\",30)', delayTime2); } if (window.addEventListener) window.addEventListener(\"load\", InitializeMarquee2, false); else if (window.attachEvent) window.attachEvent(\"onload\", InitializeMarquee2); else if (document.getElementById) window.onload=InitializeMarquee2; // Corrigendum var delayTime3=500; var marqueeSpeed3=1; var pauseTime3=1 ; var copySpeed3=marqueeSpeed3; var pauseSpeed3=(pauseTime3==0)? copySpeed3: 0; var actualHeight3=''; function ScrollMarquee3() { if (parseInt(crossMarquee3.style.top)>(actualHeight3*(-1)+8)) crossMarquee3.style.top=parseInt(crossMarquee3.style.top)-copySpeed3+\"px\" ; else crossMarquee3.style.top=parseInt(marqueeheight3)+8+\"px\"; } function InitializeMarquee3() { crossMarquee3=document.getElementById(\"vmarquee3\"); crossMarquee3.style.top=0; marqueeheight3=document.getElementById(\"marqueecontainer3\").offsetHeight; actualHeight3=crossMarquee3.offsetHeight ; if (window.opera || navigator.userAgent.indexOf(\"Netscape/7\")!=-1) { crossMarquee3.style.height=marqueeheight3+\"px\"; crossMarquee3.style.overflow=\"scroll\"; return; } setTimeout('lefttime=setInterval(\"ScrollMarquee3()\",30)', delayTime3); } if (window.addEventListener) window.addEventListener(\"load\", InitializeMarquee3, false); else if (window.attachEvent) window.attachEvent(\"onload\", InitializeMarquee3); else if (document.getElementById) window.onload=InitializeMarquee3; $(document).ready(function() { loadnicci('ContentNicci', 'vDOWF0A7F0DUpjzp'); }); ePublishing System The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode. Tender Title Reference No Closing Date Bid Opening Date 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM Latest Tenders updates every 15 mins. More... Corrigendum Title Reference No Closing Date Bid Opening Date 1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM Latest Corrigendum updates every 15 mins. More... Certifying Agency",
+          "ePublishing System The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode.",
+          "ePublishing System",
+          "The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode.",
+          "",
+          "Tender Title Reference No Closing Date Bid Opening Date 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM Latest Tenders updates every 15 mins. More... Corrigendum Title Reference No Closing Date Bid Opening Date 1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM Latest Corrigendum updates every 15 mins. More...",
+          "",
+          "",
+          "Tender Title Reference No Closing Date Bid Opening Date 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM Latest Tenders updates every 15 mins. More...",
+          "Tender Title Reference No Closing Date Bid Opening Date 1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM Latest Tenders updates every 15 mins. More...",
+          "Tender Title",
+          "Reference No",
+          "Closing Date",
+          "Bid Opening Date",
+          "1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM",
+          "1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery",
+          "SVNIT-CPPP-178/Garden/2026-27",
+          "29-Dec-2026 05:00 PM",
+          "30-Dec-2026 12:30 PM",
+          "2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT",
+          "2026/IRCTC/WCB/06/M3/ DECEMBER/06",
+          "17-Dec-2026 12:00 PM",
+          "17-Dec-2026 12:15 PM",
+          "3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA",
+          "BD/CGD/26-27/SCM/06",
+          "08-Jan-2027 05:00 PM",
+          "08-Jan-2027 05:00 PM",
+          "4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in.",
+          "URSC/PR/IS2026000278 01",
+          "01-Jan-2027 02:30 PM",
+          "01-Jan-2027 03:00 PM",
+          "5. Realization of Assembly fixtures and Tools for Landing Leg",
+          "VS202600410701",
+          "29-Dec-2026 02:00 PM",
+          "29-Dec-2026 02:10 PM",
+          "6. TENDER",
+          "pndroekm",
+          "07-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:15 PM",
+          "7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM",
+          "288/2026-27",
+          "31-Dec-2026 03:00 PM",
+          "31-Dec-2026 03:30 PM",
+          "8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION",
+          "ADOOR M C ROAD ELECTRICAL 288/26-27",
+          "31-Dec-2026 03:00 PM",
+          "31-Dec-2026 03:30 PM",
+          "9. TENDER",
+          "pndroekm",
+          "07-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:15 PM",
+          "10. TENDER",
+          "pndroekm",
+          "07-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:15 PM",
+          "Latest Tenders updates every 15 mins.",
+          "More...",
+          "",
+          "",
+          "Corrigendum Title Reference No Closing Date Bid Opening Date 1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM Latest Corrigendum updates every 15 mins. More...",
+          "Corrigendum Title Reference No Closing Date Bid Opening Date 1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM Latest Corrigendum updates every 15 mins. More...",
+          "Corrigendum Title",
+          "Reference No",
+          "Closing Date",
+          "Bid Opening Date",
+          "1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM",
+          "1. Due date extension-vii",
+          "PE-299",
+          "04-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:00 PM",
+          "2. Date Extension",
+          "HO Contracts BE Pkg 06 Enabling 2026 340",
+          "29-Dec-2026 03:00 PM",
+          "29-Dec-2026 03:30 PM",
+          "3. Prebid Clarifications and Bid Extension",
+          "HO Contracts BE Pkg 06 Enabling 2026 340",
+          "29-Dec-2026 03:00 PM",
+          "29-Dec-2026 03:30 PM",
+          "4. 1st extension",
+          "WE-456",
+          "15-Jan-2027 04:00 PM",
+          "18-Jan-2027 05:30 PM",
+          "5. Price Bid Format has been Updated",
+          "3000015635",
+          "30-Dec-2026 01:00 PM",
+          "30-Dec-2026 04:00 PM",
+          "6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg)",
+          "TM(M)/0025/DODY/ELL Cranes",
+          "01-Feb-2027 12:00 PM",
+          "01-Feb-2027 03:00 PM",
+          "7. Bid Validity has been updated as per tender terms and conditions.",
+          "3000015591",
+          "18-Dec-2026 01:00 PM",
+          "18-Dec-2026 04:00 PM",
+          "8. Due date extended till 04.01.2027 and changes in the technical specification",
+          "RFQ 3600003136",
+          "04-Jan-2027 01:00 PM",
+          "04-Jan-2027 04:00 PM",
+          "9. CORRIGENDUM NO. 02",
+          "CSL/CKSRU/TEN/718/2026-27",
+          "21-Dec-2026 04:00 PM",
+          "21-Dec-2026 04:30 PM",
+          "10. EMD",
+          "HIN-JM-02011/1/2020-Accounts",
+          "18-Dec-2026 04:00 PM",
+          "18-Dec-2026 05:00 PM",
+          "Latest Corrigendum updates every 15 mins.",
+          "More...",
+          "",
+          "Certifying Agency",
+          "Certifying Agency",
+          "",
+          "",
+          "function formSubmit(){ var F = document.getElementById(\"WebRightMenuNoDSC_0\"); if(F.CaptchaText.value == \"\" && F.UserName.value == \"\") { alert(\"Please enter all the fields\"); return false; } if(F.CaptchaText.value == \"\") { alert(\"Captcha cannot be blank.\"); return false; } if(F.CaptchaText.value.length != 6) { alert(\"Please enter valid captcha\"); F.CaptchaText.value = \"\"; F.CaptchaText.focus(); return false; } if(F.UserName.value == \"\") { alert(\"Login id cannot be blank.\"); return false; } var atpos=F.UserName.value.indexOf(\"@\"); if(F.UserName.value != \"\" && atpos<1) { alert(\"Please enter valid Login ID \"); F.UserName.value = \"\"; return false; } } <a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer document.getElementById(\"login\").style.display='block'; var all = document.getElementsByClassName(\"Clickhere\"); for (var i = 0; i < all.length; i++) { all[i].style.display = 'block'; } Search with ID/Title/Reference no Advanced Search FAQ Feedback",
+          "function formSubmit(){ var F = document.getElementById(\"WebRightMenuNoDSC_0\"); if(F.CaptchaText.value == \"\" && F.UserName.value == \"\") { alert(\"Please enter all the fields\"); return false; } if(F.CaptchaText.value == \"\") { alert(\"Captcha cannot be blank.\"); return false; } if(F.CaptchaText.value.length != 6) { alert(\"Please enter valid captcha\"); F.CaptchaText.value = \"\"; F.CaptchaText.focus(); return false; } if(F.UserName.value == \"\") { alert(\"Login id cannot be blank.\"); return false; } var atpos=F.UserName.value.indexOf(\"@\"); if(F.UserName.value != \"\" && atpos<1) { alert(\"Please enter valid Login ID \"); F.UserName.value = \"\"; return false; } } <a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer document.getElementById(\"login\").style.display='block'; var all = document.getElementsByClassName(\"Clickhere\"); for (var i = 0; i < all.length; i++) { all[i].style.display = 'block'; }",
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p>",
+          "Find My Nodal Officer",
+          "Search with ID/Title/Reference no",
+          "Advanced Search",
+          "",
+          "Advanced Search",
+          "Advanced Search",
+          "",
+          "",
+          "",
+          "Advanced Search",
+          "FAQ Feedback",
+          "FAQ Feedback",
+          "FAQ Feedback"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.975Z",
+      "evidenceHash": "9e9ecb6cc0bca53506e251af37063decb4855135f790571b2933c2e497207013"
+    },
+    {
+      "externalKey": "cppp-procurement:mis-reports-tenders-by-location-tenders-by-classification-tenders-in-archive-cancelled/retendered-downloads-debarment-list-announcements-recognitions-site-compatibility-related-links:mis-reports-tenders-by-location-tenders-by-classification-tenders-in-archive-cancelled/retendered-downloads-debarment-list-announcements-recognitions-site-compatibility-related-links",
+      "sensorId": "cppp-procurement",
+      "title": "MIS Reports Tenders by Location Tenders by Classification Tenders in Archive Cancelled/Retendered Downloads Debarment List Announcements Recognitions Site compatibility Related Links",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://gepnicreports.gov.in/eprocreports/epub",
+      "tenderReference": "MIS Reports Tenders by Location Tenders by Classification Tenders in Archive Cancelled/Retendered Downloads Debarment List Announcements Recognitions Site compatibility Related Links",
+      "geographicPrecision": "unknown",
+      "note": " | Tenders by Location |  | Tenders by Classification |  | Tenders in Archive |  | Cancelled/Retendered |  | Downloads |  | Debarment List |  | Announcements |  | Recognitions |  | Site compatibility |  | Related Links |  |  |  |  |  |  |  |  |  | ",
+      "raw": {
+        "cells": [
+          "MIS Reports Tenders by Location Tenders by Classification Tenders in Archive Cancelled/Retendered Downloads Debarment List Announcements Recognitions Site compatibility Related Links",
+          "MIS Reports",
+          "",
+          "Tenders by Location",
+          "",
+          "Tenders by Classification",
+          "",
+          "Tenders in Archive",
+          "",
+          "Cancelled/Retendered",
+          "",
+          "Downloads",
+          "",
+          "Debarment List",
+          "",
+          "Announcements",
+          "",
+          "Recognitions",
+          "",
+          "Site compatibility",
+          "",
+          "Related Links",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.975Z",
+      "evidenceHash": "2a99785c0ce8a145f8937222104cb239c754f836a24e5d34a7a0c30d40648ca1"
+    },
+    {
+      "externalKey": "cppp-procurement:epublishing-system-the-central-public-procurement-portal-of-government-of-india-facilitates-all-the-central-government-organisations-to-publish-their-tender-enquiries,-corrigenda-and-award-of-contract-details.-the-system-also-enables-users-to-migrate-to-total-electronic-procurement-mode.:epublishing-system-the-central-public-procurement-portal-of-government-of-india-facilitates-all-the-central-government-organisations-to-publish-their-tender-enquiries,-corrigenda-and-award-of-contract-details.-the-system-also-enables-users-to-migrate-to-total-electronic-procurement-mode.",
+      "sensorId": "cppp-procurement",
+      "title": "ePublishing System The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode.",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?service=home",
+      "tenderReference": "ePublishing System The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode.",
+      "locationText": "Award, Mumbai, Maharashtra",
+      "geographicPrecision": "locality",
+      "note": "The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode.",
+      "raw": {
+        "cells": [
+          "ePublishing System The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode.",
+          "ePublishing System",
+          "The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode."
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.977Z",
+      "evidenceHash": "3fea96107ff9339980f1fe8976d79323a3b9a22e2318f49043fd90b4ab9489de"
+    },
+    {
+      "externalKey": "cppp-procurement:1.-the-admin-back-side-and-type-iii-quarters-selection-lawn-1,-planting,-site-cleaning,-soil-leveling,-urea-1-bag,-dap-1-bag,-vermicompost.-gardens-are-key-areas-that-require-regular-30-days-maintenance-to-preserve-their-aesthetic-appeal-and-greenery-svnit-cppp-178/garden/2026-27-29-dec-2026-05:00-pm-30-dec-2026-12:30-pm-2.-limited-e-tender-bid-document-for-provision-of-onboard-catering-services-in-mail-/-express-/-super-fast-trains-having-pantry-car-/-mini-pantries-in-partial-/-complete-unbundling-model-for-a-period-of-06-months-or-finalization-commencement-2026/irctc/wcb/06/m3/-december/06-17-dec-2026-12:00-pm-17-dec-2026-12:15-pm-3.-last-mile-connectivity-,-direct-marketing-agency,-and-associated-pe-laying-works-for-png-connections-in-arwal-ga-bd/cgd/26-27/scm/06-08-jan-2027-05:00-pm-08-jan-2027-05:00-pm-4.-procurement-of-end-to-end-realisation-of-rf-reflective-mesh-gores-and-assembly-of-antenna-rf-reflective-mesh-gores-on-build-to-print-basis-for-microwave-antenna-assembly-.-for-more-details-visit-our-website-www.isro.gov.in.-ursc/pr/is2026000278-01-01-jan-2027-02:30-pm-01-jan-2027-03:00-pm-5.-realization-of-assembly-fixtures-and-tools-for-landing-leg-vs202600410701-29-dec-2026-02:00-pm-29-dec-2026-02:10-pm-6.-tender-pndroekm-07-jan-2027-04:00-pm-07-jan-2027-04:15-pm-7.-tender-for-interior-furnishing-of-adoor-m.c.-road-branch-and-atm-288/2026-27-31-dec-2026-03:00-pm-31-dec-2026-03:30-pm-8.-tender-for-electrification-works-of-adoor-m.c.-road-branch-and-atm,-pathanamthitta-district-,-kollam-region-adoor-m-c-road-electrical-288/26-27-31-dec-2026-03:00-pm-31-dec-2026-03:30-pm-9.-tender-pndroekm-07-jan-2027-04:00-pm-07-jan-2027-04:15-pm-10.-tender-pndroekm-07-jan-2027-04:00-pm-07-jan-2027-04:15-pm:1.-the-admin-back-side-and-type-iii-quarters-selection-lawn-1,-planting,-site-cleaning,-soil-leveling,-urea-1-bag,-dap-1-bag,-vermicompost.-gardens-are-key-areas-that-require-regular-30-days-maintenance-to-preserve-their-aesthetic-appeal-and-greenery-svnit-cppp-178/garden/2026-27-29-dec-2026-05:00-pm-30-dec-2026-12:30-pm-2.-limited-e-tender-bid-document-for-provision-of-onboard-catering-services-in-mail-/-express-/-super-fast-trains-having-pantry-car-/-mini-pantries-in-partial-/-complete-unbundling-model-for-a-period-of-06-months-or-finalization-commencement-2026/irctc/wcb/06/m3/-december/06-17-dec-2026-12:00-pm-17-dec-2026-12:15-pm-3.-last-mile-connectivity-,-direct-marketing-agency,-and-associated-pe-laying-works-for-png-connections-in-arwal-ga-bd/cgd/26-27/scm/06-08-jan-2027-05:00-pm-08-jan-2027-05:00-pm-4.-procurement-of-end-to-end-realisation-of-rf-reflective-mesh-gores-and-assembly-of-antenna-rf-reflective-mesh-gores-on-build-to-print-basis-for-microwave-antenna-assembly-.-for-more-details-visit-our-website-www.isro.gov.in.-ursc/pr/is2026000278-01-01-jan-2027-02:30-pm-01-jan-2027-03:00-pm-5.-realization-of-assembly-fixtures-and-tools-for-landing-leg-vs202600410701-29-dec-2026-02:00-pm-29-dec-2026-02:10-pm-6.-tender-pndroekm-07-jan-2027-04:00-pm-07-jan-2027-04:15-pm-7.-tender-for-interior-furnishing-of-adoor-m.c.-road-branch-and-atm-288/2026-27-31-dec-2026-03:00-pm-31-dec-2026-03:30-pm-8.-tender-for-electrification-works-of-adoor-m.c.-road-branch-and-atm,-pathanamthitta-district-,-kollam-region-adoor-m-c-road-electrical-288/26-27-31-dec-2026-03:00-pm-31-dec-2026-03:30-pm-9.-tender-pndroekm-07-jan-2027-04:00-pm-07-jan-2027-04:15-pm-10.-tender-pndroekm-07-jan-2027-04:00-pm-07-jan-2027-04:15-pm",
+      "sensorId": "cppp-procurement",
+      "title": "1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDL",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=S1jUjjTAKNwATgIAf83yuRg%3D%3D",
+      "tenderReference": "1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM",
+      "geographicPrecision": "unknown",
+      "note": "SVNIT-CPPP-178/Garden/2026-27 | 29-Dec-2026 05:00 PM | 30-Dec-2026 12:30 PM | 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT | 2026/IRCTC/WCB/06/M3/ DECEMBER/06 | 17-Dec-2026 12:00 PM | 17-Dec-2026 12:15 PM | 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA | BD/CGD/26-27/SCM/06 | 08-Jan-2027 05:00 PM | 08-Jan-2027 05:00 PM | 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. | URSC/PR/IS2026000278 01 | 01-Jan-2027 02:30 PM | 01-Jan-2027 03:00 PM | 5. Realization of Assembly fixtures and Tools for Landing Leg | VS202600410701 | 29-Dec-2026 02:00 PM | 29-Dec-2026 02:10 PM | 6. TENDER | pndroekm | 07-Jan-2027 04:00 PM | 07-Jan-2027 04:15 PM | 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM | 288/2026-27 | 31-Dec-2026 03:00 PM | 31-Dec-2026 03:30 PM | 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION | ADOOR M C ROAD ELECTRICAL 288/26-27 | 31-Dec-2026 03:00 PM | 31-Dec-2026 03:30 PM | 9. TENDER | pndroekm | 07-Jan-2027 04:00 PM | 07-Jan-2027 04:15 PM | 10. TENDER | pndroekm | 07-Jan-2027 04:00 PM | 07-Jan-2027 04:15 PM",
+      "raw": {
+        "cells": [
+          "1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery SVNIT-CPPP-178/Garden/2026-27 29-Dec-2026 05:00 PM 30-Dec-2026 12:30 PM 2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT 2026/IRCTC/WCB/06/M3/ DECEMBER/06 17-Dec-2026 12:00 PM 17-Dec-2026 12:15 PM 3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA BD/CGD/26-27/SCM/06 08-Jan-2027 05:00 PM 08-Jan-2027 05:00 PM 4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in. URSC/PR/IS2026000278 01 01-Jan-2027 02:30 PM 01-Jan-2027 03:00 PM 5. Realization of Assembly fixtures and Tools for Landing Leg VS202600410701 29-Dec-2026 02:00 PM 29-Dec-2026 02:10 PM 6. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM 288/2026-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION ADOOR M C ROAD ELECTRICAL 288/26-27 31-Dec-2026 03:00 PM 31-Dec-2026 03:30 PM 9. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM 10. TENDER pndroekm 07-Jan-2027 04:00 PM 07-Jan-2027 04:15 PM",
+          "1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery",
+          "SVNIT-CPPP-178/Garden/2026-27",
+          "29-Dec-2026 05:00 PM",
+          "30-Dec-2026 12:30 PM",
+          "2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT",
+          "2026/IRCTC/WCB/06/M3/ DECEMBER/06",
+          "17-Dec-2026 12:00 PM",
+          "17-Dec-2026 12:15 PM",
+          "3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA",
+          "BD/CGD/26-27/SCM/06",
+          "08-Jan-2027 05:00 PM",
+          "08-Jan-2027 05:00 PM",
+          "4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in.",
+          "URSC/PR/IS2026000278 01",
+          "01-Jan-2027 02:30 PM",
+          "01-Jan-2027 03:00 PM",
+          "5. Realization of Assembly fixtures and Tools for Landing Leg",
+          "VS202600410701",
+          "29-Dec-2026 02:00 PM",
+          "29-Dec-2026 02:10 PM",
+          "6. TENDER",
+          "pndroekm",
+          "07-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:15 PM",
+          "7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM",
+          "288/2026-27",
+          "31-Dec-2026 03:00 PM",
+          "31-Dec-2026 03:30 PM",
+          "8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION",
+          "ADOOR M C ROAD ELECTRICAL 288/26-27",
+          "31-Dec-2026 03:00 PM",
+          "31-Dec-2026 03:30 PM",
+          "9. TENDER",
+          "pndroekm",
+          "07-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:15 PM",
+          "10. TENDER",
+          "pndroekm",
+          "07-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:15 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.978Z",
+      "evidenceHash": "064e49cf2fe1b9085581d06eafb3a4f689748468b625976b53bb00ace9584f34"
+    },
+    {
+      "externalKey": "cppp-procurement:svnit-cppp-178/garden/2026-27:1.-the-admin-back-side-and-type-iii-quarters-selection-lawn-1,-planting,-site-cleaning,-soil-leveling,-urea-1-bag,-dap-1-bag,-vermicompost.-gardens-are-key-areas-that-require-regular-30-days-maintenance-to-preserve-their-aesthetic-appeal-and-greenery",
+      "sensorId": "cppp-procurement",
+      "title": "1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=S1jUjjTAKNwATgIAf83yuRg%3D%3D",
+      "tenderReference": "SVNIT-CPPP-178/Garden/2026-27",
+      "geographicPrecision": "unknown",
+      "note": "29-Dec-2026 05:00 PM | 30-Dec-2026 12:30 PM",
+      "raw": {
+        "cells": [
+          "1. The Admin Back Side and Type-III Quarters Selection Lawn-1, Planting, Site Cleaning, Soil Leveling, Urea 1-bag, DAP 1-bag, Vermicompost. gardens are key areas that require regular 30 days maintenance to preserve their aesthetic appeal and greenery",
+          "SVNIT-CPPP-178/Garden/2026-27",
+          "29-Dec-2026 05:00 PM",
+          "30-Dec-2026 12:30 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.978Z",
+      "evidenceHash": "b0e0de789a6711b96f143902d391bf005db04de811f8af1755f8583f6b51d46f"
+    },
+    {
+      "externalKey": "cppp-procurement:2.-limited-e-tender-bid-document-for-provision-of-onboard-catering-services-in-mail-/-express-/-super-fast-trains-having-pantry-car-/-mini-pantries-in-partial-/-complete-unbundling-model-for-a-period-of-06-months-or-finalization-commencement:2.-limited-e-tender-bid-document-for-provision-of-onboard-catering-services-in-mail-/-express-/-super-fast-trains-having-pantry-car-/-mini-pantries-in-partial-/-complete-unbundling-model-for-a-period-of-06-months-or-finalization-commencement",
+      "sensorId": "cppp-procurement",
+      "title": "2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=S14fJTrHTj%2BjfO82XduOUyg%3D%3D",
+      "tenderReference": "2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT",
+      "geographicPrecision": "unknown",
+      "note": "17-Dec-2026 12:00 PM | 17-Dec-2026 12:15 PM",
+      "raw": {
+        "cells": [
+          "2. LIMITED E-TENDER BID DOCUMENT FOR PROVISION OF ONBOARD CATERING SERVICES IN MAIL / EXPRESS / SUPER FAST TRAINS HAVING PANTRY CAR / MINI PANTRIES IN PARTIAL / COMPLETE UNBUNDLING MODEL FOR A PERIOD OF 06 MONTHS OR FINALIZATION COMMENCEMENT",
+          "2026/IRCTC/WCB/06/M3/ DECEMBER/06",
+          "17-Dec-2026 12:00 PM",
+          "17-Dec-2026 12:15 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.978Z",
+      "evidenceHash": "549de1ab61717641a10559abbcf4b3690e539bc6cc00286c3101503bd635b670"
+    },
+    {
+      "externalKey": "cppp-procurement:bd/cgd/26-27/scm/06:3.-last-mile-connectivity-,-direct-marketing-agency,-and-associated-pe-laying-works-for-png-connections-in-arwal-ga",
+      "sensorId": "cppp-procurement",
+      "title": "3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=ShNfovjgY5l5ITQIFbgRbBw%3D%3D",
+      "tenderReference": "BD/CGD/26-27/SCM/06",
+      "geographicPrecision": "unknown",
+      "note": "08-Jan-2027 05:00 PM | 08-Jan-2027 05:00 PM",
+      "raw": {
+        "cells": [
+          "3. Last Mile Connectivity , Direct Marketing Agency, and associated PE Laying works for PNG connections in Arwal GA",
+          "BD/CGD/26-27/SCM/06",
+          "08-Jan-2027 05:00 PM",
+          "08-Jan-2027 05:00 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.978Z",
+      "evidenceHash": "102f1ada3c7540fb5feadc8e6b50d8c1ae20e6b2ad808ff9a4118afe66842e83"
+    },
+    {
+      "externalKey": "cppp-procurement:ursc/pr/is2026000278-01:4.-procurement-of-end-to-end-realisation-of-rf-reflective-mesh-gores-and-assembly-of-antenna-rf-reflective-mesh-gores-on-build-to-print-basis-for-microwave-antenna-assembly-.-for-more-details-visit-our-website-www.isro.gov.in.",
+      "sensorId": "cppp-procurement",
+      "title": "4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in.",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=SuM6BZGe5MY4YpqxANIcx9w%3D%3D",
+      "tenderReference": "URSC/PR/IS2026000278 01",
+      "geographicPrecision": "unknown",
+      "note": "01-Jan-2027 02:30 PM | 01-Jan-2027 03:00 PM",
+      "raw": {
+        "cells": [
+          "4. Procurement of End to End realisation of RF reflective mesh gores and assembly of antenna RF reflective mesh gores on build to print basis for microwave antenna assembly . For more details visit our website www.isro.gov.in.",
+          "URSC/PR/IS2026000278 01",
+          "01-Jan-2027 02:30 PM",
+          "01-Jan-2027 03:00 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.978Z",
+      "evidenceHash": "999c316315bfbd3bfbddc6a30ca5131252ae1e7a62811ac911535220cd28003f"
+    },
+    {
+      "externalKey": "cppp-procurement:vs202600410701:5.-realization-of-assembly-fixtures-and-tools-for-landing-leg",
+      "sensorId": "cppp-procurement",
+      "title": "5. Realization of Assembly fixtures and Tools for Landing Leg",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=SIWQNCzeLyGNC8BN6Ed4CCw%3D%3D",
+      "tenderReference": "VS202600410701",
+      "geographicPrecision": "unknown",
+      "note": "29-Dec-2026 02:00 PM | 29-Dec-2026 02:10 PM",
+      "raw": {
+        "cells": [
+          "5. Realization of Assembly fixtures and Tools for Landing Leg",
+          "VS202600410701",
+          "29-Dec-2026 02:00 PM",
+          "29-Dec-2026 02:10 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.978Z",
+      "evidenceHash": "143ce59272e17b8fb5ac519c8ffe12f717797f74553801552b37e8c02ff5b9bd"
+    },
+    {
+      "externalKey": "cppp-procurement:6.-tender:6.-tender",
+      "sensorId": "cppp-procurement",
+      "title": "6. TENDER",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=SpSeNbp%2B5Mw0RI9LHPFoGng%3D%3D",
+      "tenderReference": "6. TENDER",
+      "geographicPrecision": "unknown",
+      "note": "07-Jan-2027 04:00 PM | 07-Jan-2027 04:15 PM",
+      "raw": {
+        "cells": [
+          "6. TENDER",
+          "pndroekm",
+          "07-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:15 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.978Z",
+      "evidenceHash": "ad1c09aeb42a7df5045ed2cd5b19bcd9b6c8f02c302056dc6ef3c8814a1e0cb5"
+    },
+    {
+      "externalKey": "cppp-procurement:7.-tender-for-interior-furnishing-of-adoor-m.c.-road-branch-and-atm:7.-tender-for-interior-furnishing-of-adoor-m.c.-road-branch-and-atm",
+      "sensorId": "cppp-procurement",
+      "title": "7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=SZKMgdLshIE9C56c1HExxsw%3D%3D",
+      "tenderReference": "7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM",
+      "geographicPrecision": "unknown",
+      "note": "31-Dec-2026 03:00 PM | 31-Dec-2026 03:30 PM",
+      "raw": {
+        "cells": [
+          "7. TENDER FOR INTERIOR FURNISHING OF ADOOR M.C. ROAD BRANCH AND ATM",
+          "288/2026-27",
+          "31-Dec-2026 03:00 PM",
+          "31-Dec-2026 03:30 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.979Z",
+      "evidenceHash": "7ccc38c0b5f98a357d60d608d0e821dc6a6a96f19a117f9eec1f07a43ae02b8e"
+    },
+    {
+      "externalKey": "cppp-procurement:8.-tender-for-electrification-works-of-adoor-m.c.-road-branch-and-atm,-pathanamthitta-district-,-kollam-region:8.-tender-for-electrification-works-of-adoor-m.c.-road-branch-and-atm,-pathanamthitta-district-,-kollam-region",
+      "sensorId": "cppp-procurement",
+      "title": "8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=SAiyL%2Fat0imTMLRpamWcW8A%3D%3D",
+      "tenderReference": "8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION",
+      "geographicPrecision": "unknown",
+      "note": "31-Dec-2026 03:00 PM | 31-Dec-2026 03:30 PM",
+      "raw": {
+        "cells": [
+          "8. TENDER FOR ELECTRIFICATION WORKS OF ADOOR M.C. ROAD BRANCH AND ATM, PATHANAMTHITTA DISTRICT , KOLLAM REGION",
+          "ADOOR M C ROAD ELECTRICAL 288/26-27",
+          "31-Dec-2026 03:00 PM",
+          "31-Dec-2026 03:30 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.979Z",
+      "evidenceHash": "8af2a2d44c91f916e3cf4a750d30d19e635604c680f4e23a2e3aae9900ae04e9"
+    },
+    {
+      "externalKey": "cppp-procurement:9.-tender:9.-tender",
+      "sensorId": "cppp-procurement",
+      "title": "9. TENDER",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=S5CpSl%2B6Il2Ojq2vz%2FlJYEw%3D%3D",
+      "tenderReference": "9. TENDER",
+      "geographicPrecision": "unknown",
+      "note": "07-Jan-2027 04:00 PM | 07-Jan-2027 04:15 PM",
+      "raw": {
+        "cells": [
+          "9. TENDER",
+          "pndroekm",
+          "07-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:15 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.979Z",
+      "evidenceHash": "5bb9c7bfc1388c1afc3f54d4487918fa51f4f8a89d26c643b44686ec68071488"
+    },
+    {
+      "externalKey": "cppp-procurement:10.-tender:10.-tender",
+      "sensorId": "cppp-procurement",
+      "title": "10. TENDER",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=Home&service=direct&session=T&sp=SojrQjLY32Yr%2BdqaGcvAqVQ%3D%3D",
+      "tenderReference": "10. TENDER",
+      "geographicPrecision": "unknown",
+      "note": "07-Jan-2027 04:00 PM | 07-Jan-2027 04:15 PM",
+      "raw": {
+        "cells": [
+          "10. TENDER",
+          "pndroekm",
+          "07-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:15 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.979Z",
+      "evidenceHash": "97a26174ec23e81577d65e6cf5d6e5b203524df7d24f21145b7d43f3302525bb"
+    },
+    {
+      "externalKey": "cppp-procurement:latest-tenders-updates-every-15-mins.:latest-tenders-updates-every-15-mins.",
+      "sensorId": "cppp-procurement",
+      "title": "Latest Tenders updates every 15 mins.",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FrontEndLatestActiveTenders&service=page",
+      "tenderReference": "Latest Tenders updates every 15 mins.",
+      "geographicPrecision": "unknown",
+      "raw": {
+        "cells": [
+          "Latest Tenders updates every 15 mins.",
+          "More..."
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.979Z",
+      "evidenceHash": "7cf8c0cd6e6631a907ea63a0cb4ef8ae2e64baf54b24c5f69a09e17920cbb6b8"
+    },
+    {
+      "externalKey": "cppp-procurement:bid-opening-date:corrigendum-title",
+      "sensorId": "cppp-procurement",
+      "title": "Corrigendum Title",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?service=home",
+      "tenderReference": "Bid Opening Date",
+      "geographicPrecision": "unknown",
+      "note": "Closing Date | Bid Opening Date",
+      "raw": {
+        "cells": [
+          "Corrigendum Title",
+          "Reference No",
+          "Closing Date",
+          "Bid Opening Date"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.979Z",
+      "evidenceHash": "c093e30bcba98ba8104d21aeb57195a6187c74d780c5d845bcc7a73d24c87ed2"
+    },
+    {
+      "externalKey": "cppp-procurement:1.-due-date-extension-vii-pe-299-04-jan-2027-04:00-pm-07-jan-2027-04:00-pm-2.-date-extension-ho-contracts-be-pkg-06-enabling-2026-340-29-dec-2026-03:00-pm-29-dec-2026-03:30-pm-3.-prebid-clarifications-and-bid-extension-ho-contracts-be-pkg-06-enabling-2026-340-29-dec-2026-03:00-pm-29-dec-2026-03:30-pm-4.-1st-extension-we-456-15-jan-2027-04:00-pm-18-jan-2027-05:30-pm-5.-price-bid-format-has-been-updated-3000015635-30-dec-2026-01:00-pm-30-dec-2026-04:00-pm-6.-extension-for-bid-submission---replacement-of-seven-level-luffing-jetty-cranes-for-nd(mbi)-and-nd(vzg)-tm(m)/0025/dody/ell-cranes-01-feb-2027-12:00-pm-01-feb-2027-03:00-pm-7.-bid-validity-has-been-updated-as-per-tender-terms-and-conditions.-3000015591-18-dec-2026-01:00-pm-18-dec-2026-04:00-pm-8.-due-date-extended-till-04.01.2027-and-changes-in-the-technical-specification-rfq-3600003136-04-jan-2027-01:00-pm-04-jan-2027-04:00-pm-9.-corrigendum-no.-02-csl/cksru/ten/718/2026-27-21-dec-2026-04:00-pm-21-dec-2026-04:30-pm-10.-emd-hin-jm-02011/1/2020-accounts-18-dec-2026-04:00-pm-18-dec-2026-05:00-pm:1.-due-date-extension-vii-pe-299-04-jan-2027-04:00-pm-07-jan-2027-04:00-pm-2.-date-extension-ho-contracts-be-pkg-06-enabling-2026-340-29-dec-2026-03:00-pm-29-dec-2026-03:30-pm-3.-prebid-clarifications-and-bid-extension-ho-contracts-be-pkg-06-enabling-2026-340-29-dec-2026-03:00-pm-29-dec-2026-03:30-pm-4.-1st-extension-we-456-15-jan-2027-04:00-pm-18-jan-2027-05:30-pm-5.-price-bid-format-has-been-updated-3000015635-30-dec-2026-01:00-pm-30-dec-2026-04:00-pm-6.-extension-for-bid-submission---replacement-of-seven-level-luffing-jetty-cranes-for-nd(mbi)-and-nd(vzg)-tm(m)/0025/dody/ell-cranes-01-feb-2027-12:00-pm-01-feb-2027-03:00-pm-7.-bid-validity-has-been-updated-as-per-tender-terms-and-conditions.-3000015591-18-dec-2026-01:00-pm-18-dec-2026-04:00-pm-8.-due-date-extended-till-04.01.2027-and-changes-in-the-technical-specification-rfq-3600003136-04-jan-2027-01:00-pm-04-jan-2027-04:00-pm-9.-corrigendum-no.-02-csl/cksru/ten/718/2026-27-21-dec-2026-04:00-pm-21-dec-2026-04:30-pm-10.-emd-hin-jm-02011/1/2020-accounts-18-dec-2026-04:00-pm-18-dec-2026-05:00-pm",
+      "sensorId": "cppp-procurement",
+      "title": "1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacem",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SKmlx3Rr4LfiwvvWX%2FEzwNQ%3D%3D",
+      "tenderReference": "1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM",
+      "geographicPrecision": "unknown",
+      "note": "PE-299 | 04-Jan-2027 04:00 PM | 07-Jan-2027 04:00 PM | 2. Date Extension | HO Contracts BE Pkg 06 Enabling 2026 340 | 29-Dec-2026 03:00 PM | 29-Dec-2026 03:30 PM | 3. Prebid Clarifications and Bid Extension | HO Contracts BE Pkg 06 Enabling 2026 340 | 29-Dec-2026 03:00 PM | 29-Dec-2026 03:30 PM | 4. 1st extension | WE-456 | 15-Jan-2027 04:00 PM | 18-Jan-2027 05:30 PM | 5. Price Bid Format has been Updated | 3000015635 | 30-Dec-2026 01:00 PM | 30-Dec-2026 04:00 PM | 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) | TM(M)/0025/DODY/ELL Cranes | 01-Feb-2027 12:00 PM | 01-Feb-2027 03:00 PM | 7. Bid Validity has been updated as per tender terms and conditions. | 3000015591 | 18-Dec-2026 01:00 PM | 18-Dec-2026 04:00 PM | 8. Due date extended till 04.01.2027 and changes in the technical specification | RFQ 3600003136 | 04-Jan-2027 01:00 PM | 04-Jan-2027 04:00 PM | 9. CORRIGENDUM NO. 02 | CSL/CKSRU/TEN/718/2026-27 | 21-Dec-2026 04:00 PM | 21-Dec-2026 04:30 PM | 10. EMD | HIN-JM-02011/1/2020-Accounts | 18-Dec-2026 04:00 PM | 18-Dec-2026 05:00 PM",
+      "raw": {
+        "cells": [
+          "1. Due date extension-vii PE-299 04-Jan-2027 04:00 PM 07-Jan-2027 04:00 PM 2. Date Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 3. Prebid Clarifications and Bid Extension HO Contracts BE Pkg 06 Enabling 2026 340 29-Dec-2026 03:00 PM 29-Dec-2026 03:30 PM 4. 1st extension WE-456 15-Jan-2027 04:00 PM 18-Jan-2027 05:30 PM 5. Price Bid Format has been Updated 3000015635 30-Dec-2026 01:00 PM 30-Dec-2026 04:00 PM 6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg) TM(M)/0025/DODY/ELL Cranes 01-Feb-2027 12:00 PM 01-Feb-2027 03:00 PM 7. Bid Validity has been updated as per tender terms and conditions. 3000015591 18-Dec-2026 01:00 PM 18-Dec-2026 04:00 PM 8. Due date extended till 04.01.2027 and changes in the technical specification RFQ 3600003136 04-Jan-2027 01:00 PM 04-Jan-2027 04:00 PM 9. CORRIGENDUM NO. 02 CSL/CKSRU/TEN/718/2026-27 21-Dec-2026 04:00 PM 21-Dec-2026 04:30 PM 10. EMD HIN-JM-02011/1/2020-Accounts 18-Dec-2026 04:00 PM 18-Dec-2026 05:00 PM",
+          "1. Due date extension-vii",
+          "PE-299",
+          "04-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:00 PM",
+          "2. Date Extension",
+          "HO Contracts BE Pkg 06 Enabling 2026 340",
+          "29-Dec-2026 03:00 PM",
+          "29-Dec-2026 03:30 PM",
+          "3. Prebid Clarifications and Bid Extension",
+          "HO Contracts BE Pkg 06 Enabling 2026 340",
+          "29-Dec-2026 03:00 PM",
+          "29-Dec-2026 03:30 PM",
+          "4. 1st extension",
+          "WE-456",
+          "15-Jan-2027 04:00 PM",
+          "18-Jan-2027 05:30 PM",
+          "5. Price Bid Format has been Updated",
+          "3000015635",
+          "30-Dec-2026 01:00 PM",
+          "30-Dec-2026 04:00 PM",
+          "6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg)",
+          "TM(M)/0025/DODY/ELL Cranes",
+          "01-Feb-2027 12:00 PM",
+          "01-Feb-2027 03:00 PM",
+          "7. Bid Validity has been updated as per tender terms and conditions.",
+          "3000015591",
+          "18-Dec-2026 01:00 PM",
+          "18-Dec-2026 04:00 PM",
+          "8. Due date extended till 04.01.2027 and changes in the technical specification",
+          "RFQ 3600003136",
+          "04-Jan-2027 01:00 PM",
+          "04-Jan-2027 04:00 PM",
+          "9. CORRIGENDUM NO. 02",
+          "CSL/CKSRU/TEN/718/2026-27",
+          "21-Dec-2026 04:00 PM",
+          "21-Dec-2026 04:30 PM",
+          "10. EMD",
+          "HIN-JM-02011/1/2020-Accounts",
+          "18-Dec-2026 04:00 PM",
+          "18-Dec-2026 05:00 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.979Z",
+      "evidenceHash": "0dfedc06e9f4201e851d76e164fd0f07132f7b24ccc8daa122ce5ef7e5031656"
+    },
+    {
+      "externalKey": "cppp-procurement:pe-299:1.-due-date-extension-vii",
+      "sensorId": "cppp-procurement",
+      "title": "1. Due date extension-vii",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SKmlx3Rr4LfiwvvWX%2FEzwNQ%3D%3D",
+      "tenderReference": "PE-299",
+      "geographicPrecision": "unknown",
+      "note": "04-Jan-2027 04:00 PM | 07-Jan-2027 04:00 PM",
+      "raw": {
+        "cells": [
+          "1. Due date extension-vii",
+          "PE-299",
+          "04-Jan-2027 04:00 PM",
+          "07-Jan-2027 04:00 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "fc39c3439903071315a743afad852e24ff4276a9f525c7579ed1f119191747ad"
+    },
+    {
+      "externalKey": "cppp-procurement:ho-contracts-be-pkg-06-enabling-2026-340:2.-date-extension",
+      "sensorId": "cppp-procurement",
+      "title": "2. Date Extension",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SmoZbE4hldma3Dy6lu5hiug%3D%3D",
+      "tenderReference": "HO Contracts BE Pkg 06 Enabling 2026 340",
+      "geographicPrecision": "unknown",
+      "note": "29-Dec-2026 03:00 PM | 29-Dec-2026 03:30 PM",
+      "raw": {
+        "cells": [
+          "2. Date Extension",
+          "HO Contracts BE Pkg 06 Enabling 2026 340",
+          "29-Dec-2026 03:00 PM",
+          "29-Dec-2026 03:30 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "a2ae0eb2e360bdf452de2a7a3bd5e94f3ae823ba536dda73cda594535db40ffb"
+    },
+    {
+      "externalKey": "cppp-procurement:3.-prebid-clarifications-and-bid-extension:3.-prebid-clarifications-and-bid-extension",
+      "sensorId": "cppp-procurement",
+      "title": "3. Prebid Clarifications and Bid Extension",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=S4LWW0GfD4JBSwvBe9UjU2g%3D%3D",
+      "tenderReference": "3. Prebid Clarifications and Bid Extension",
+      "geographicPrecision": "unknown",
+      "note": "29-Dec-2026 03:00 PM | 29-Dec-2026 03:30 PM",
+      "raw": {
+        "cells": [
+          "3. Prebid Clarifications and Bid Extension",
+          "HO Contracts BE Pkg 06 Enabling 2026 340",
+          "29-Dec-2026 03:00 PM",
+          "29-Dec-2026 03:30 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "7a21300294a5b68814f5b173ff2d01fbf8aeb2d548d05d7df128755b9c399cb2"
+    },
+    {
+      "externalKey": "cppp-procurement:we-456:4.-1st-extension",
+      "sensorId": "cppp-procurement",
+      "title": "4. 1st extension",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SsJhuf4C%2Bg2UAif4K3z1%2F%2FQ%3D%3D",
+      "tenderReference": "WE-456",
+      "geographicPrecision": "unknown",
+      "note": "15-Jan-2027 04:00 PM | 18-Jan-2027 05:30 PM",
+      "raw": {
+        "cells": [
+          "4. 1st extension",
+          "WE-456",
+          "15-Jan-2027 04:00 PM",
+          "18-Jan-2027 05:30 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "2956085b84260cbc93a4c5102f9d3b7abf355edd5d51a84f8f8c1bd1d5684f23"
+    },
+    {
+      "externalKey": "cppp-procurement:5.-price-bid-format-has-been-updated:5.-price-bid-format-has-been-updated",
+      "sensorId": "cppp-procurement",
+      "title": "5. Price Bid Format has been Updated",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SBG8oh1%2B1%2Ba5b5yjvIjAyiA%3D%3D",
+      "tenderReference": "5. Price Bid Format has been Updated",
+      "geographicPrecision": "unknown",
+      "note": "30-Dec-2026 01:00 PM | 30-Dec-2026 04:00 PM",
+      "raw": {
+        "cells": [
+          "5. Price Bid Format has been Updated",
+          "3000015635",
+          "30-Dec-2026 01:00 PM",
+          "30-Dec-2026 04:00 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "cbd5492eb9e0995ef59756921fc3dfeb22adf5f82c0e43ed802a1cc29e860ee6"
+    },
+    {
+      "externalKey": "cppp-procurement:6.-extension-for-bid-submission---replacement-of-seven-level-luffing-jetty-cranes-for-nd(mbi)-and-nd(vzg):6.-extension-for-bid-submission---replacement-of-seven-level-luffing-jetty-cranes-for-nd(mbi)-and-nd(vzg)",
+      "sensorId": "cppp-procurement",
+      "title": "6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg)",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SfWNhmZcTPiXDMM3hyXi6mw%3D%3D",
+      "tenderReference": "6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg)",
+      "geographicPrecision": "unknown",
+      "note": "01-Feb-2027 12:00 PM | 01-Feb-2027 03:00 PM",
+      "raw": {
+        "cells": [
+          "6. Extension for Bid Submission - Replacement of Seven Level Luffing Jetty Cranes for ND(Mbi) and ND(Vzg)",
+          "TM(M)/0025/DODY/ELL Cranes",
+          "01-Feb-2027 12:00 PM",
+          "01-Feb-2027 03:00 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "d3be888931e2406fa808c36012fdb658b2cc1ec3f22ede6dda792ee9732f2127"
+    },
+    {
+      "externalKey": "cppp-procurement:7.-bid-validity-has-been-updated-as-per-tender-terms-and-conditions.:7.-bid-validity-has-been-updated-as-per-tender-terms-and-conditions.",
+      "sensorId": "cppp-procurement",
+      "title": "7. Bid Validity has been updated as per tender terms and conditions.",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=Sv1Z0kLagEL90tZMJR4wAMg%3D%3D",
+      "tenderReference": "7. Bid Validity has been updated as per tender terms and conditions.",
+      "geographicPrecision": "unknown",
+      "note": "18-Dec-2026 01:00 PM | 18-Dec-2026 04:00 PM",
+      "raw": {
+        "cells": [
+          "7. Bid Validity has been updated as per tender terms and conditions.",
+          "3000015591",
+          "18-Dec-2026 01:00 PM",
+          "18-Dec-2026 04:00 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "e97196c8174a75b010db969d12e021d9255d6271be254aafdc9a418bee6ef637"
+    },
+    {
+      "externalKey": "cppp-procurement:rfq-3600003136:8.-due-date-extended-till-04.01.2027-and-changes-in-the-technical-specification",
+      "sensorId": "cppp-procurement",
+      "title": "8. Due date extended till 04.01.2027 and changes in the technical specification",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=St%2F%2FiOYj08xHgrM2%2F9oWDqg%3D%3D",
+      "tenderReference": "RFQ 3600003136",
+      "geographicPrecision": "unknown",
+      "note": "04-Jan-2027 01:00 PM | 04-Jan-2027 04:00 PM",
+      "raw": {
+        "cells": [
+          "8. Due date extended till 04.01.2027 and changes in the technical specification",
+          "RFQ 3600003136",
+          "04-Jan-2027 01:00 PM",
+          "04-Jan-2027 04:00 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "6daf7cc4d56c30918057f7fbb866cc7656bc40ef6d145502c6ef25e104ea52cb"
+    },
+    {
+      "externalKey": "cppp-procurement:csl/cksru/ten/718/2026-27:9.-corrigendum-no.-02",
+      "sensorId": "cppp-procurement",
+      "title": "9. CORRIGENDUM NO. 02",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SpDkiPn2KZW48Lz5%2Fr1fn3g%3D%3D",
+      "tenderReference": "CSL/CKSRU/TEN/718/2026-27",
+      "geographicPrecision": "unknown",
+      "note": "21-Dec-2026 04:00 PM | 21-Dec-2026 04:30 PM",
+      "raw": {
+        "cells": [
+          "9. CORRIGENDUM NO. 02",
+          "CSL/CKSRU/TEN/718/2026-27",
+          "21-Dec-2026 04:00 PM",
+          "21-Dec-2026 04:30 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "f240fad706bf84a8cc20c41afd24f6bfe87b2103b626259ec28445f44cd70be5"
+    },
+    {
+      "externalKey": "cppp-procurement:hin-jm-02011/1/2020-accounts:10.-emd",
+      "sensorId": "cppp-procurement",
+      "title": "10. EMD",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SiR3KiSwuICwW3IetWviXmw%3D%3D",
+      "tenderReference": "HIN-JM-02011/1/2020-Accounts",
+      "geographicPrecision": "unknown",
+      "note": "18-Dec-2026 04:00 PM | 18-Dec-2026 05:00 PM",
+      "raw": {
+        "cells": [
+          "10. EMD",
+          "HIN-JM-02011/1/2020-Accounts",
+          "18-Dec-2026 04:00 PM",
+          "18-Dec-2026 05:00 PM"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "5eb7be1f4a081e1039f779b3c2cb321640e8db999b6adf39e27ed8dc2db16760"
+    },
+    {
+      "externalKey": "cppp-procurement:more...:latest-corrigendum-updates-every-15-mins.",
+      "sensorId": "cppp-procurement",
+      "title": "Latest Corrigendum updates every 15 mins.",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FrontEndLatestActiveCorrigendums&service=page",
+      "tenderReference": "More...",
+      "geographicPrecision": "unknown",
+      "raw": {
+        "cells": [
+          "Latest Corrigendum updates every 15 mins.",
+          "More..."
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "0773af26443e6f32d109781f1ca4093fabf7959ffe67e36973702902e2e4730d"
+    },
+    {
+      "externalKey": "cppp-procurement:certifying-agency:certifying-agency",
+      "sensorId": "cppp-procurement",
+      "title": "Certifying Agency",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink_3&page=Home&service=direct&session=T&sp=SSTQC_Audit_Report.pdf",
+      "tenderReference": "Certifying Agency",
+      "geographicPrecision": "unknown",
+      "note": " | ",
+      "raw": {
+        "cells": [
+          "Certifying Agency",
+          "Certifying Agency",
+          "",
+          ""
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "ea1073301c4d03debbee04fe13118cc6319eb9620daa87f23b16d8e6f31957e7"
+    },
+    {
+      "externalKey": "cppp-procurement:<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>-find-my-nodal-officer:function-formsubmit(){-var-f-=-document.getelementbyid(\"webrightmenunodsc_0\");-if(f.captchatext.value-==-\"\"-&&-f.username.value-==-\"\")-{-alert(\"please-enter-all-the-fields\");-return-false;-}-if(f.captchatext.value-==-\"\")-{-alert(\"captcha-cannot-be-blank.\");-return-false;-}-if(f.captchatext.value.length-!=-6)-{-alert(\"please-enter-valid-captcha\");-f.captchatext.value-=-\"\";-f.captchatext.focus();-return-false;-}-if(f.username.value-==-\"\")-{-alert(\"login-id-cannot-be-blank.\");-return-false;-}-var-atpos=f.username.value.indexof(\"@\");-if(f.username.value-!=-\"\"-&&-atpos<1)-{-alert(\"please-enter-valid-login-id-\");-f.username.value-=-\"\";-return-false;-}-}-<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>-find-my-nodal-officer-document.getelementbyid(\"login\").style.display='block';-var-all-=-document.getelementsbyclassname(\"clickhere\");-for-(var-i-=-0;-i-<-all.length;-i++)-{-all[i].style.display-=-'block';-}",
+      "sensorId": "cppp-procurement",
+      "title": "function formSubmit(){ var F = document.getElementById(\"WebRightMenuNoDSC_0\"); if(F.CaptchaText.value == \"\" && F.UserName.value == \"\") { alert(\"Please enter all the fields\"); return false; } if(F.CaptchaText.value == \"\") { alert(\"Captcha cannot be blank.\"); return false; } if(F.CaptchaText.value.length != 6) { alert(\"Please enter valid captcha\"); F.CaptchaText.value = \"\"; F.CaptchaText.focus(); return false; } if(F.UserName.value == \"\") { alert(\"Login id cannot be blank.\"); return false; } var a",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24WebHomeBorder.%24WebRightMenuNoDSC.login&page=Home&service=direct&session=T",
+      "tenderReference": "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+      "geographicPrecision": "unknown",
+      "note": "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer | <a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> | Find My Nodal Officer",
+      "raw": {
+        "cells": [
+          "function formSubmit(){ var F = document.getElementById(\"WebRightMenuNoDSC_0\"); if(F.CaptchaText.value == \"\" && F.UserName.value == \"\") { alert(\"Please enter all the fields\"); return false; } if(F.CaptchaText.value == \"\") { alert(\"Captcha cannot be blank.\"); return false; } if(F.CaptchaText.value.length != 6) { alert(\"Please enter valid captcha\"); F.CaptchaText.value = \"\"; F.CaptchaText.focus(); return false; } if(F.UserName.value == \"\") { alert(\"Login id cannot be blank.\"); return false; } var atpos=F.UserName.value.indexOf(\"@\"); if(F.UserName.value != \"\" && atpos<1) { alert(\"Please enter valid Login ID \"); F.UserName.value = \"\"; return false; } } <a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer document.getElementById(\"login\").style.display='block'; var all = document.getElementsByClassName(\"Clickhere\"); for (var i = 0; i < all.length; i++) { all[i].style.display = 'block'; }",
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p>",
+          "Find My Nodal Officer"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "2bc51614fdeef7c125214c3a9dce0af2d01b26eb7ee2a9b3f8455f03e598e066"
+    },
+    {
+      "externalKey": "cppp-procurement:<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>-find-my-nodal-officer:<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>-find-my-nodal-officer",
+      "sensorId": "cppp-procurement",
+      "title": "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24WebHomeBorder.%24WebRightMenuNoDSC.login&page=Home&service=direct&session=T",
+      "tenderReference": "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+      "geographicPrecision": "unknown",
+      "note": "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> | Find My Nodal Officer",
+      "raw": {
+        "cells": [
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p>",
+          "Find My Nodal Officer"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "3556a6a329c6064defc91d847bd73bc59c062bbd4884912c7e607bde40333119"
+    },
+    {
+      "externalKey": "cppp-procurement:<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>:<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>-find-my-nodal-officer",
+      "sensorId": "cppp-procurement",
+      "title": "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?component=%24WebHomeBorder.%24WebRightMenuNoDSC.login&page=Home&service=direct&session=T",
+      "tenderReference": "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p>",
+      "geographicPrecision": "unknown",
+      "note": "Find My Nodal Officer",
+      "raw": {
+        "cells": [
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p> Find My Nodal Officer",
+          "<a href=\"\" title=\"Login\" ><img src=\"images/home_login_button_2.png\" align=\"absmiddle\" border=\"0\"> </a> <p align=\"justify\" style=\"color:red;\">Your browser JavaScript has been disabled. Kindly enable script for further process.</p>",
+          "Find My Nodal Officer"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "108b21af296ddb893fc78c202f2687c7c8030c2b72860255f1a9b75dbf2fa998"
+    },
+    {
+      "externalKey": "cppp-procurement:advanced-search",
+      "sensorId": "cppp-procurement",
+      "title": "Advanced Search",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FrontEndAdvancedSearch&service=page",
+      "geographicPrecision": "unknown",
+      "note": "Advanced Search | Advanced Search |  |  |  | Advanced Search",
+      "raw": {
+        "cells": [
+          "Advanced Search",
+          "",
+          "Advanced Search",
+          "Advanced Search",
+          "",
+          "",
+          "",
+          "Advanced Search"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.980Z",
+      "evidenceHash": "2c0d16e58bf57afa1c1d7ac558b21fe536c9850eb8506177635b501eb3366228"
+    },
+    {
+      "externalKey": "cppp-procurement:advanced-search:advanced-search",
+      "sensorId": "cppp-procurement",
+      "title": "Advanced Search",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FrontEndAdvancedSearch&service=page",
+      "tenderReference": "Advanced Search",
+      "geographicPrecision": "unknown",
+      "note": " |  |  | Advanced Search",
+      "raw": {
+        "cells": [
+          "Advanced Search",
+          "Advanced Search",
+          "",
+          "",
+          "",
+          "Advanced Search"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.981Z",
+      "evidenceHash": "3cfa219b95cc308514f96d08949e26b3879505e6075e2880c01e101b6ee7def8"
+    },
+    {
+      "externalKey": "cppp-procurement:advanced-search",
+      "sensorId": "cppp-procurement",
+      "title": "Advanced Search",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FrontEndAdvancedSearch&service=page",
+      "geographicPrecision": "unknown",
+      "note": " |  | Advanced Search",
+      "raw": {
+        "cells": [
+          "Advanced Search",
+          "",
+          "",
+          "",
+          "Advanced Search"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.981Z",
+      "evidenceHash": "3acb203d3dfdfa399639bc549e52fcb61a2538e0114fe1fbfa5a833a9a2bdf9f"
+    },
+    {
+      "externalKey": "cppp-procurement:faq-feedback:faq-feedback",
+      "sensorId": "cppp-procurement",
+      "title": "FAQ Feedback",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FAQFrontEnd&service=page",
+      "tenderReference": "FAQ Feedback",
+      "geographicPrecision": "unknown",
+      "note": "FAQ Feedback",
+      "raw": {
+        "cells": [
+          "FAQ Feedback",
+          "FAQ Feedback",
+          "FAQ Feedback"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.981Z",
+      "evidenceHash": "ae93373e1740f173638f3eae6ac3a9275926ee8b93a456133ba5f8b38c27e708"
+    },
+    {
+      "externalKey": "cppp-procurement:faq-feedback:faq-feedback",
+      "sensorId": "cppp-procurement",
+      "title": "FAQ Feedback",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FAQFrontEnd&service=page",
+      "tenderReference": "FAQ Feedback",
+      "geographicPrecision": "unknown",
+      "raw": {
+        "cells": [
+          "FAQ Feedback",
+          "FAQ Feedback"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.981Z",
+      "evidenceHash": "ec827a12ff77b7353dc1e9e60cc289aa7af9c64f1a888a784d42ac09221fb38b"
+    },
+    {
+      "externalKey": "cppp-procurement:visitor-no:1446827-contents-owned-and-maintained-by-concerned-departments-in-coordination-with-finance-department-and-information-technology-department,-government-of-india-designed,-developed-and-hosted-by-national-informatics-centre-version-:-1.09.21-30-apr-2024-(c)-2017-tenders-nic,-all-rights-reserved.site-best-viewed-in-ie-10-and-above,-with-a-screen-resolution-1024-x-768.-portal-policies:visitor-no:1446827-contents-owned-and-maintained-by-concerned-departments-in-coordination-with-finance-department-and-information-technology-department,-government-of-india-designed,-developed-and-hosted-by-national-informatics-centre-version-:-1.09.21-30-apr-2024-(c)-2017-tenders-nic,-all-rights-reserved.site-best-viewed-in-ie-10-and-above,-with-a-screen-resolution-1024-x-768.-portal-policies",
+      "sensorId": "cppp-procurement",
+      "title": "Visitor No:1446827 Contents owned and maintained by concerned Departments in coordination with Finance Department and Information Technology Department, Government of India Designed, Developed and Hosted by National Informatics Centre Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. Portal policies",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "http://www.nic.in/",
+      "tenderReference": "Visitor No:1446827 Contents owned and maintained by concerned Departments in coordination with Finance Department and Information Technology Department, Government of India Designed, Developed and Hosted by National Informatics Centre Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. Portal policies",
+      "geographicPrecision": "unknown",
+      "note": "Contents owned and maintained by concerned Departments in coordination with Finance Department and Information Technology Department, Government of India | Designed, Developed and Hosted by National Informatics Centre Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. Portal policies | Designed, Developed and Hosted by National Informatics Centre | Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. | Portal policies",
+      "raw": {
+        "cells": [
+          "Visitor No:1446827 Contents owned and maintained by concerned Departments in coordination with Finance Department and Information Technology Department, Government of India Designed, Developed and Hosted by National Informatics Centre Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. Portal policies",
+          "Visitor No:1446827",
+          "Contents owned and maintained by concerned Departments in coordination with Finance Department and Information Technology Department, Government of India",
+          "Designed, Developed and Hosted by National Informatics Centre Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. Portal policies",
+          "Designed, Developed and Hosted by National Informatics Centre",
+          "Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768.",
+          "Portal policies"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.981Z",
+      "evidenceHash": "4a73b5306dc876688ba860e2f4aae6ebc8b21194996d7a8338cd68c19d2a726f"
+    },
+    {
+      "externalKey": "cppp-procurement:designed,-developed-and-hosted-by-national-informatics-centre-version-:-1.09.21-30-apr-2024-(c)-2017-tenders-nic,-all-rights-reserved.site-best-viewed-in-ie-10-and-above,-with-a-screen-resolution-1024-x-768.-portal-policies:designed,-developed-and-hosted-by-national-informatics-centre-version-:-1.09.21-30-apr-2024-(c)-2017-tenders-nic,-all-rights-reserved.site-best-viewed-in-ie-10-and-above,-with-a-screen-resolution-1024-x-768.-portal-policies",
+      "sensorId": "cppp-procurement",
+      "title": "Designed, Developed and Hosted by National Informatics Centre Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. Portal policies",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "http://www.nic.in/",
+      "tenderReference": "Designed, Developed and Hosted by National Informatics Centre Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. Portal policies",
+      "geographicPrecision": "unknown",
+      "note": "Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. | Portal policies",
+      "raw": {
+        "cells": [
+          "Designed, Developed and Hosted by National Informatics Centre Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768. Portal policies",
+          "Designed, Developed and Hosted by National Informatics Centre",
+          "Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768.",
+          "Portal policies"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.981Z",
+      "evidenceHash": "7ce3b1dffecda50dd9d7267e228b2bf82616f8449aa09c400d81ab0020cb2438"
+    },
+    {
+      "externalKey": "cppp-procurement:version-:-1.09.21-30-apr-2024-(c)-2017-tenders-nic,-all-rights-reserved.site-best-viewed-in-ie-10-and-above,-with-a-screen-resolution-1024-x-768.:designed,-developed-and-hosted-by-national-informatics-centre",
+      "sensorId": "cppp-procurement",
+      "title": "Designed, Developed and Hosted by National Informatics Centre",
+      "authority": "Government of India eProcurement System",
+      "jurisdiction": "India",
+      "fiscalYear": "2026-27",
+      "state": "procured",
+      "sourceUrl": "http://www.nic.in/",
+      "tenderReference": "Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768.",
+      "geographicPrecision": "unknown",
+      "note": "Portal policies",
+      "raw": {
+        "cells": [
+          "Designed, Developed and Hosted by National Informatics Centre",
+          "Version : 1.09.21 30-Apr-2024 (c) 2017 Tenders NIC, All rights reserved.Site best viewed in IE 10 and above, with a screen resolution 1024 x 768.",
+          "Portal policies"
+        ]
+      },
+      "observedAt": "2026-12-17T07:13:45.981Z",
+      "evidenceHash": "14388338c69526ab2f59cbc9567af7792ad041237c915087c9a02d4538dd87eb"
     },
     {
       "externalKey": "cag-audits:125868",
@@ -339,7 +1665,7 @@
       "raw": {
         "reportId": "125868"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "205794a80943bd3635a7bc223d41a01e470561532645d8edd03b5608b457d741"
     },
     {
@@ -355,7 +1681,7 @@
       "raw": {
         "reportId": "125867"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "215392ea4c81c34f5d3fe8bf31c93b8ebc0cb07f14330f6fa46a93e2376f426d"
     },
     {
@@ -371,7 +1697,7 @@
       "raw": {
         "reportId": "125866"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "2b9e8dcf147e57d20c4bc88513325ff7c8c7309a6f43aa854cb8c4ecaabf1450"
     },
     {
@@ -387,7 +1713,7 @@
       "raw": {
         "reportId": "125865"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "0605c461b02234747dff27b36ef2783e360c07362a502725da31958a587136ca"
     },
     {
@@ -403,7 +1729,7 @@
       "raw": {
         "reportId": "125864"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "4bb95320e26107bdb0fc5265d3b7ea2779c0b9a478e22e3bec06b37c68274513"
     },
     {
@@ -419,7 +1745,7 @@
       "raw": {
         "reportId": "125863"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "f959bd70025a2e007144679aa3f830a11c8b440ddd618f5534865ab37593d1a1"
     },
     {
@@ -435,7 +1761,7 @@
       "raw": {
         "reportId": "125861"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "92db0c14f24e424b97741f220843d6a9548ebcb95ca69aa97d1fc722edb6e452"
     },
     {
@@ -451,7 +1777,7 @@
       "raw": {
         "reportId": "125857"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "249ede5df7a8f17e7b737649e96edeb50bb771a05c60866cc8fc6e200a28a55a"
     },
     {
@@ -467,7 +1793,7 @@
       "raw": {
         "reportId": "125856"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "2bbe3214337ddbf40f64f42029197c3c70825bdc49d9259e508f2b63aa6732c2"
     },
     {
@@ -483,7 +1809,7 @@
       "raw": {
         "reportId": "125849"
       },
-      "observedAt": "2026-12-17T00:54:47.805Z",
+      "observedAt": "2026-12-17T07:13:50.716Z",
       "evidenceHash": "0603e8d7bcf0d82b9b3fa5147b5b05da2e8c5b17079c0605bbe4ed6d4309b8de"
     },
     {
@@ -496,7 +1822,7 @@
       "state": "procured",
       "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Estate%20Department/Docs/Flashlight.pdf",
       "geographicPrecision": "unknown",
-      "observedAt": "2026-12-17T00:54:43.979Z",
+      "observedAt": "2026-12-17T07:13:47.378Z",
       "evidenceHash": "81dfe8e5c03a24c4ce4fd8b93e3c1da8c09a7249130ef659e65f6c7b7f51cf9c"
     },
     {
@@ -515,7 +1841,7 @@
         "anchorText": "Documents",
         "rowText": ""
       },
-      "observedAt": "2026-12-17T00:55:16.908Z",
+      "observedAt": "2026-12-17T07:14:19.196Z",
       "evidenceHash": "61bd51e18f1d42812bd6bab3510326a0780d9cf2164adb00f40f68d4d1cf50ea"
     },
     {
@@ -534,7 +1860,7 @@
         "anchorText": "View",
         "rowText": "Publication No. 1 Accessible Version : View(330 KB)"
       },
-      "observedAt": "2026-12-17T00:55:16.913Z",
+      "observedAt": "2026-12-17T07:14:19.200Z",
       "evidenceHash": "98f3a0159d1595bd610aabdace02baf1875122e0884269c103c9977b31e9a80b"
     },
     {
@@ -553,7 +1879,7 @@
         "anchorText": "View",
         "rowText": "Publication No. 2 Accounts and Treasury Accessible Version : View(3 MB)"
       },
-      "observedAt": "2026-12-17T00:55:16.913Z",
+      "observedAt": "2026-12-17T07:14:19.200Z",
       "evidenceHash": "b1791c4a12ac45b5d3726a54a05e19dde256ce9c9dc45dd70872b977b2f12ac9"
     },
     {
@@ -572,7 +1898,7 @@
         "anchorText": "View",
         "rowText": "Publication No. 3 Goods and Services Tax Accessible Version : View(646 KB)"
       },
-      "observedAt": "2026-12-17T00:55:16.913Z",
+      "observedAt": "2026-12-17T07:14:19.200Z",
       "evidenceHash": "fbf3ae269903440d20a249b74266c279ced57a709416fc163780e2c03573cb82"
     },
     {
@@ -591,7 +1917,7 @@
         "anchorText": "View",
         "rowText": "Publication 4 State Lottery Directorate Accessible Version : View(805 KB)"
       },
-      "observedAt": "2026-12-17T00:55:16.913Z",
+      "observedAt": "2026-12-17T07:14:19.200Z",
       "evidenceHash": "0027879964af3f69f2d2582ac47fe73307a3dde2c4f63345a55da18dafbc1b36"
     },
     {
@@ -610,7 +1936,7 @@
         "anchorText": "View",
         "rowText": "प्रकाशन क्रमांक ५ विमा संचालनालय Accessible Version : View(665 KB)"
       },
-      "observedAt": "2026-12-17T00:55:16.913Z",
+      "observedAt": "2026-12-17T07:14:19.200Z",
       "evidenceHash": "6036def264788f186d220882b274916aebc13797634d1f560852dfe9f5cdf074"
     },
     {
@@ -629,7 +1955,7 @@
         "anchorText": "View",
         "rowText": "Publication No. 6 Local Fund Accessible Version : View(303 KB)"
       },
-      "observedAt": "2026-12-17T00:55:16.913Z",
+      "observedAt": "2026-12-17T07:14:19.200Z",
       "evidenceHash": "e7e268a27220a9291a1a620f5a490ff29fab8e01e68580c643c58a8d6aeb33c0"
     },
     {
@@ -647,9 +1973,18 @@
         "contentType": "application/pdf",
         "httpStatus": 206
       },
-      "observedAt": "2026-12-17T00:55:15.685Z",
+      "observedAt": "2026-12-17T07:14:18.900Z",
       "evidenceHash": "3a9c2f50401ae3f034ea6b049b944ab96ff6cb974f500110ddc6efc5fcae43a2"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "fromExternalKey": "cppp-procurement:<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>-find-my-nodal-officer:function-formsubmit(){-var-f-=-document.getelementbyid(\"webrightmenunodsc_0\");-if(f.captchatext.value-==-\"\"-&&-f.username.value-==-\"\")-{-alert(\"please-enter-all-the-fields\");-return-false;-}-if(f.captchatext.value-==-\"\")-{-alert(\"captcha-cannot-be-blank.\");-return-false;-}-if(f.captchatext.value.length-!=-6)-{-alert(\"please-enter-valid-captcha\");-f.captchatext.value-=-\"\";-f.captchatext.focus();-return-false;-}-if(f.username.value-==-\"\")-{-alert(\"login-id-cannot-be-blank.\");-return-false;-}-var-atpos=f.username.value.indexof(\"@\");-if(f.username.value-!=-\"\"-&&-atpos<1)-{-alert(\"please-enter-valid-login-id-\");-f.username.value-=-\"\";-return-false;-}-}-<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>-find-my-nodal-officer-document.getelementbyid(\"login\").style.display='block';-var-all-=-document.getelementsbyclassname(\"clickhere\");-for-(var-i-=-0;-i-<-all.length;-i++)-{-all[i].style.display-=-'block';-}",
+      "toExternalKey": "cppp-procurement:<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>-find-my-nodal-officer:<a-href=\"\"-title=\"login\"-><img-src=\"images/home_login_button_2.png\"-align=\"absmiddle\"-border=\"0\">-</a>-<p-align=\"justify\"-style=\"color:red;\">your-browser-javascript-has-been-disabled.-kindly-enable-script-for-further-process.</p>-find-my-nodal-officer",
+      "relation": "procured → procured",
+      "basis": "exact_tender_reference",
+      "confidence": 1,
+      "reference": "<AHREF=\"\"TITLE=\"LOGIN\"><IMGSRC=\"IMAGES/HOME_LOGIN_BUTTON_2.PNG\"ALIGN=\"ABSMIDDLE\"BORDER=\"0\"></A><PALIGN=\"JUSTIFY\"STYLE=\"COLOR:RED;\">YOURBROWSERJAVASCRIPTHASBEENDISABLED.KINDLYENABLESCRIPTFORFURTHERPROCESS.</P>FINDMYNODALOFFICER"
+    }
+  ]
 }
