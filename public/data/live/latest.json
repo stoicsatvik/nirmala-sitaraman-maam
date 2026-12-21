@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:03:49.743Z",
+  "generatedAt": "2026-12-21T22:36:37.632Z",
   "semantics": {
     "live": "Freshly polled public-source observations, not a claim of real-time banking or treasury telemetry.",
     "amount": "Amounts are included only when parsed with sufficient confidence from the primary source.",
@@ -21,7 +21,7 @@
       "kind": "accounts",
       "sourceUrl": "https://cga.nic.in/MonthlyReport/Published/4/2026-2027.aspx",
       "expectedFreshness": "monthly publication, polled hourly",
-      "fetchedAt": "2026-12-21T15:03:09.573Z",
+      "fetchedAt": "2026-12-21T22:35:57.063Z",
       "ok": true,
       "recordCount": 6,
       "error": null
@@ -34,7 +34,7 @@
       "kind": "sanctions",
       "sourceUrl": "https://pfms.nic.in/",
       "expectedFreshness": "source dependent, availability checked hourly",
-      "fetchedAt": "2026-12-21T15:03:09.583Z",
+      "fetchedAt": "2026-12-21T22:35:57.078Z",
       "ok": false,
       "recordCount": 0,
       "error": "fetch failed"
@@ -47,7 +47,7 @@
       "kind": "procurement",
       "sourceUrl": "https://www.eprocure.gov.in/epublish/app?service=home",
       "expectedFreshness": "latest tenders published about every 15 minutes; polled hourly",
-      "fetchedAt": "2026-12-21T15:03:09.584Z",
+      "fetchedAt": "2026-12-21T22:35:57.079Z",
       "ok": true,
       "recordCount": 46,
       "error": null
@@ -60,7 +60,7 @@
       "kind": "procurement",
       "sourceUrl": "https://bidplus-global.gem.gov.in/",
       "expectedFreshness": "near-publication, polled hourly",
-      "fetchedAt": "2026-12-21T15:03:09.586Z",
+      "fetchedAt": "2026-12-21T22:35:57.081Z",
       "ok": true,
       "recordCount": 0,
       "error": null
@@ -73,7 +73,7 @@
       "kind": "audit",
       "sourceUrl": "https://cag.gov.in/en/audit-report",
       "expectedFreshness": "publication driven, polled hourly",
-      "fetchedAt": "2026-12-21T15:03:09.587Z",
+      "fetchedAt": "2026-12-21T22:35:57.082Z",
       "ok": true,
       "recordCount": 10,
       "error": null
@@ -86,7 +86,7 @@
       "kind": "procurement",
       "sourceUrl": "https://portal.mcgm.gov.in/irj/portal/anonymous/qltendersswm_new",
       "expectedFreshness": "publication driven, polled hourly",
-      "fetchedAt": "2026-12-21T15:03:09.589Z",
+      "fetchedAt": "2026-12-21T22:35:57.085Z",
       "ok": true,
       "recordCount": 3,
       "error": null
@@ -99,7 +99,7 @@
       "kind": "budget",
       "sourceUrl": "https://finance.maharashtra.gov.in/en/document-category/program-budget-2026-27-part-1/",
       "expectedFreshness": "publication driven, polled hourly",
-      "fetchedAt": "2026-12-21T15:03:43.318Z",
+      "fetchedAt": "2026-12-21T22:36:30.812Z",
       "ok": true,
       "recordCount": 7,
       "error": null
@@ -112,7 +112,7 @@
       "kind": "budget",
       "sourceUrl": "https://www.mcgm.gov.in/irj/portal/anonymous?NavigationTarget=navurl%3A%2F%2Ff3befed572b418f7e1e2a087db58f448",
       "expectedFreshness": "publication driven, polled hourly",
-      "fetchedAt": "2026-12-21T15:03:43.317Z",
+      "fetchedAt": "2026-12-21T22:36:30.811Z",
       "ok": true,
       "recordCount": 0,
       "error": "Official BMC FY 2026-27 Standing Committee PDF was reachable, but neither table nor strict text parsing produced a work row. No rows were guessed."
@@ -125,7 +125,7 @@
       "kind": "procurement",
       "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=ResultOfTenders&service=page",
       "expectedFreshness": "publication driven, availability checked hourly",
-      "fetchedAt": "2026-12-21T15:03:43.319Z",
+      "fetchedAt": "2026-12-21T22:36:30.813Z",
       "ok": true,
       "recordCount": 0,
       "error": "CPPP award surface is reachable, but the ungated response contains no strict AOC result rows. Search/captcha-gated awards are not fabricated."
@@ -138,7 +138,7 @@
       "kind": "outcome",
       "sourceUrl": "https://www.indiabudget.gov.in/doc/OutcomeBudgetE2026_2027.pdf",
       "expectedFreshness": "budget-year framework, availability checked hourly",
-      "fetchedAt": "2026-12-21T15:03:43.319Z",
+      "fetchedAt": "2026-12-21T22:36:30.814Z",
       "ok": true,
       "recordCount": 1,
       "error": null
@@ -154,8 +154,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 22004850000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹22,00,485 crore; FY budget estimate ₹41,25,494 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -172,8 +172,8 @@
           "(50.9%)"
         ]
       },
-      "observedAt": "2026-12-21T15:03:19.453Z",
-      "evidenceHash": "0065610a19f2aa33846d0fe66f51d48b9570372c215a1c82095e7da89b466518"
+      "observedAt": "2026-12-21T22:36:06.764Z",
+      "evidenceHash": "1b8c0b45778ca4d98f8cf6f01e5d2bb2f63dd7f423434038361b881984b00d82"
     },
     {
       "externalKey": "cga-monthly-accounts:interest-payments:10:2026-2027",
@@ -184,8 +184,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 7498140000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹7,49,814 crore; FY budget estimate ₹14,03,972 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -202,8 +202,8 @@
           "(52.8%)"
         ]
       },
-      "observedAt": "2026-12-21T15:03:19.454Z",
-      "evidenceHash": "04790b0e4797d580e71871d22e1ea26a5764bc04cd12f007d8b509b4d77f7901"
+      "observedAt": "2026-12-21T22:36:06.764Z",
+      "evidenceHash": "b7fcee716f4000b94df1b7c71beb327932f7e1238113a6e7ad920f0e3677c672"
     },
     {
       "externalKey": "cga-monthly-accounts:capital-expenditure:10:2026-2027",
@@ -214,8 +214,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 7049300000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹7,04,930 crore; FY budget estimate ₹12,21,821 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -232,8 +232,8 @@
           "(55.1%)"
         ]
       },
-      "observedAt": "2026-12-21T15:03:19.454Z",
-      "evidenceHash": "5fd02e1674ad59abb4251b8bc28f4080e435394e93c50447078afdec7e2c02c4"
+      "observedAt": "2026-12-21T22:36:06.764Z",
+      "evidenceHash": "0803d6c9a30975328996397eede3df55fe824ab358c28bd15465b0016807293e"
     },
     {
       "externalKey": "cga-monthly-accounts:loans-disbursed:10:2026-2027",
@@ -244,8 +244,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 1571960000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹1,57,196 crore; FY budget estimate ₹2,78,780 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -262,8 +262,8 @@
           "(54.1%)"
         ]
       },
-      "observedAt": "2026-12-21T15:03:19.454Z",
-      "evidenceHash": "ca775f5adf7865c44204f120246bd5851f91490ef18495b6961164f98eaafcde"
+      "observedAt": "2026-12-21T22:36:06.764Z",
+      "evidenceHash": "2865ca4d560c63b4ec2c8a909e8c8a506ba6b6cb89577fa4893ec4c3c24843c2"
     },
     {
       "externalKey": "cga-monthly-accounts:total-expenditure:10:2026-2027",
@@ -274,8 +274,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 29054150000000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹29,05,415 crore; FY budget estimate ₹53,47,315 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -293,8 +293,8 @@
           "(51.8%)"
         ]
       },
-      "observedAt": "2026-12-21T15:03:19.454Z",
-      "evidenceHash": "e5f4898ab6610ca8f94cb5b10d09e5e4e6442d088321eda195d44c8acb457a8a"
+      "observedAt": "2026-12-21T22:36:06.764Z",
+      "evidenceHash": "23cc4b7f86af51852b6b5392c49e4db93c5ec1fdd23dd1bb526377e9eb20382b"
     },
     {
       "externalKey": "cga-monthly-accounts:major-subsidies:10:2026-2027",
@@ -305,8 +305,8 @@
       "fiscalYear": "2026-27",
       "state": "paid",
       "amountInr": 2523048500000,
-      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
-      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=658673426",
+      "sourceUrl": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
+      "sourceDocument": "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm?rand=2055813741",
       "ministry": "Union Government",
       "note": "CGA provisional unaudited actual: ₹2,52,304.85 crore; FY budget estimate ₹4,10,512.51 crore. Aggregate account figure, not an individual treasury transaction.",
       "raw": {
@@ -323,30 +323,30 @@
           "(64%)"
         ]
       },
-      "observedAt": "2026-12-21T15:03:19.456Z",
-      "evidenceHash": "7bb7065c0b18743504275a1ae3376e3cb6c2e40711e37f2f3ffdc376f7ced6ae"
+      "observedAt": "2026-12-21T22:36:06.767Z",
+      "evidenceHash": "55111a9c9376c9ee4e07dd9e31ea73ec2279f3c7c0ba171834cd64ef0c26cd63"
     },
     {
-      "externalKey": "cppp-procurement:screen-reader-access-21-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards-epublishing-system,-government-of-india:screen-reader-access-21-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards-epublishing-system,-government-of-india",
+      "externalKey": "cppp-procurement:screen-reader-access-22-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards-epublishing-system,-government-of-india:screen-reader-access-22-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards-epublishing-system,-government-of-india",
       "sensorId": "cppp-procurement",
-      "title": "Screen Reader Access 21-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards ePublishing System, Government of India",
+      "title": "Screen Reader Access 22-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards ePublishing System, Government of India",
       "authority": "Government of India eProcurement System",
       "jurisdiction": "India",
       "fiscalYear": "2026-27",
       "state": "procured",
       "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=WebScreenReaderAccess&service=page",
-      "tenderReference": "Screen Reader Access 21-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards ePublishing System, Government of India",
+      "tenderReference": "Screen Reader Access 22-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards ePublishing System, Government of India",
       "geographicPrecision": "unknown",
-      "note": "Screen Reader Access |  |  | 21-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards | 21-Dec-2026 | Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards |  |  |  |  | ePublishing System, Government of India |  | ePublishing System, Government of India",
+      "note": "Screen Reader Access |  |  | 22-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards | 22-Dec-2026 | Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards |  |  |  |  | ePublishing System, Government of India |  | ePublishing System, Government of India",
       "raw": {
         "cells": [
-          "Screen Reader Access 21-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards ePublishing System, Government of India",
+          "Screen Reader Access 22-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards ePublishing System, Government of India",
           "Screen Reader Access",
           "Screen Reader Access",
           "",
           "",
-          "21-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
-          "21-Dec-2026",
+          "22-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+          "22-Dec-2026",
           "Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
           "",
           "",
@@ -357,8 +357,8 @@
           "ePublishing System, Government of India"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.639Z",
-      "evidenceHash": "cee4b4b1bd9c6b88fa0a0608aa25227b8bea36d0de90569a62280a2f33735828"
+      "observedAt": "2026-12-21T22:35:59.109Z",
+      "evidenceHash": "c09d93cef5d541bf536b688f642e46dc7dd2917542e602fc5facf03ba3bf2467"
     },
     {
       "externalKey": "cppp-procurement:screen-reader-access:screen-reader-access",
@@ -377,25 +377,25 @@
           "Screen Reader Access"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.640Z",
+      "observedAt": "2026-12-21T22:35:59.110Z",
       "evidenceHash": "8f2adf264a16fc96fbccbdd4d24b8e495969b728600b27332c2a99041164e7c3"
     },
     {
-      "externalKey": "cppp-procurement:21-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards:21-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards",
+      "externalKey": "cppp-procurement:22-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards:22-dec-2026-search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards",
       "sensorId": "cppp-procurement",
-      "title": "21-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+      "title": "22-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
       "authority": "Government of India eProcurement System",
       "jurisdiction": "India",
       "fiscalYear": "2026-27",
       "state": "procured",
       "sourceUrl": "https://www.eprocure.gov.in/epublish/app?page=FrontEndAdvancedSearch&service=page",
-      "tenderReference": "21-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+      "tenderReference": "22-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
       "geographicPrecision": "unknown",
       "note": "Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards |  |  |  | ",
       "raw": {
         "cells": [
-          "21-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
-          "21-Dec-2026",
+          "22-Dec-2026 Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
+          "22-Dec-2026",
           "Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
           "",
           "",
@@ -403,13 +403,13 @@
           ""
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.640Z",
-      "evidenceHash": "2e16e5451714784aacba6512dbd5000eabe24f9ad602164a71bdd5978f0806fa"
+      "observedAt": "2026-12-21T22:35:59.111Z",
+      "evidenceHash": "42ef7d5c17d51657142d9679dadba4f23ce0994069355b537283f98650a275ae"
     },
     {
-      "externalKey": "cppp-procurement:search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards:21-dec-2026",
+      "externalKey": "cppp-procurement:search-|-active-tenders-|-tenders-by-closing-date-|-corrigendum-|-cppp-home-|-bid-awards:22-dec-2026",
       "sensorId": "cppp-procurement",
-      "title": "21-Dec-2026",
+      "title": "22-Dec-2026",
       "authority": "Government of India eProcurement System",
       "jurisdiction": "India",
       "fiscalYear": "2026-27",
@@ -420,7 +420,7 @@
       "note": " |  |  | ",
       "raw": {
         "cells": [
-          "21-Dec-2026",
+          "22-Dec-2026",
           "Search | Active Tenders | Tenders by Closing Date | Corrigendum | CPPP HOME | Bid Awards",
           "",
           "",
@@ -428,8 +428,8 @@
           ""
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.640Z",
-      "evidenceHash": "612be22488e5d0a5cbbb65b64865ac6a2bdf0a2f4ffa89b772e41a88dd37766a"
+      "observedAt": "2026-12-21T22:35:59.111Z",
+      "evidenceHash": "82bf7ace4ad94db049fce199cd27633bddbe8ea128c2e99d8db7f86c05ff360a"
     },
     {
       "externalKey": "cppp-procurement:epublishing-system,-government-of-india",
@@ -449,7 +449,7 @@
           "ePublishing System, Government of India"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.641Z",
+      "observedAt": "2026-12-21T22:35:59.111Z",
       "evidenceHash": "53d002b6742259dac1f5ba78a5ce4dab875bd03e5335b507ca6aacf66edc3053"
     },
     {
@@ -469,7 +469,7 @@
           "ePublishing System, Government of India"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.641Z",
+      "observedAt": "2026-12-21T22:35:59.111Z",
       "evidenceHash": "5cd6d9114f07f26487a65c03f7b403d2f3752b3cad61311428529cd1b872e594"
     },
     {
@@ -653,7 +653,7 @@
           "FAQ Feedback"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.648Z",
+      "observedAt": "2026-12-21T22:35:59.119Z",
       "evidenceHash": "162237e6d03601a6af12778f20cd26204f5abdb1472c6d6e88d3e5503d389c41"
     },
     {
@@ -704,7 +704,7 @@
           ""
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.649Z",
+      "observedAt": "2026-12-21T22:35:59.119Z",
       "evidenceHash": "2a99785c0ce8a145f8937222104cb239c754f836a24e5d34a7a0c30d40648ca1"
     },
     {
@@ -727,7 +727,7 @@
           "The Central Public Procurement Portal of Government of India facilitates all the Central Government Organisations to publish their Tender Enquiries, Corrigenda and Award of Contract details. The system also enables users to migrate to total electronic procurement mode."
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.649Z",
+      "observedAt": "2026-12-21T22:35:59.120Z",
       "evidenceHash": "3fea96107ff9339980f1fe8976d79323a3b9a22e2318f49043fd90b4ab9489de"
     },
     {
@@ -787,7 +787,7 @@
           "07-Jan-2027 04:15 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.651Z",
+      "observedAt": "2026-12-21T22:35:59.123Z",
       "evidenceHash": "064e49cf2fe1b9085581d06eafb3a4f689748468b625976b53bb00ace9584f34"
     },
     {
@@ -810,7 +810,7 @@
           "30-Dec-2026 12:30 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.651Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "b0e0de789a6711b96f143902d391bf005db04de811f8af1755f8583f6b51d46f"
     },
     {
@@ -833,7 +833,7 @@
           "17-Dec-2026 12:15 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.651Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "549de1ab61717641a10559abbcf4b3690e539bc6cc00286c3101503bd635b670"
     },
     {
@@ -856,7 +856,7 @@
           "08-Jan-2027 05:00 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.651Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "102f1ada3c7540fb5feadc8e6b50d8c1ae20e6b2ad808ff9a4118afe66842e83"
     },
     {
@@ -879,7 +879,7 @@
           "01-Jan-2027 03:00 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.651Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "999c316315bfbd3bfbddc6a30ca5131252ae1e7a62811ac911535220cd28003f"
     },
     {
@@ -902,7 +902,7 @@
           "29-Dec-2026 02:10 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.651Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "143ce59272e17b8fb5ac519c8ffe12f717797f74553801552b37e8c02ff5b9bd"
     },
     {
@@ -925,7 +925,7 @@
           "07-Jan-2027 04:15 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.652Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "ad1c09aeb42a7df5045ed2cd5b19bcd9b6c8f02c302056dc6ef3c8814a1e0cb5"
     },
     {
@@ -948,7 +948,7 @@
           "31-Dec-2026 03:30 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.652Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "7ccc38c0b5f98a357d60d608d0e821dc6a6a96f19a117f9eec1f07a43ae02b8e"
     },
     {
@@ -971,7 +971,7 @@
           "31-Dec-2026 03:30 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.652Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "8af2a2d44c91f916e3cf4a750d30d19e635604c680f4e23a2e3aae9900ae04e9"
     },
     {
@@ -994,7 +994,7 @@
           "07-Jan-2027 04:15 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.652Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "5bb9c7bfc1388c1afc3f54d4487918fa51f4f8a89d26c643b44686ec68071488"
     },
     {
@@ -1017,7 +1017,7 @@
           "07-Jan-2027 04:15 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.652Z",
+      "observedAt": "2026-12-21T22:35:59.124Z",
       "evidenceHash": "97a26174ec23e81577d65e6cf5d6e5b203524df7d24f21145b7d43f3302525bb"
     },
     {
@@ -1037,7 +1037,7 @@
           "More..."
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.652Z",
+      "observedAt": "2026-12-21T22:35:59.125Z",
       "evidenceHash": "7cf8c0cd6e6631a907ea63a0cb4ef8ae2e64baf54b24c5f69a09e17920cbb6b8"
     },
     {
@@ -1060,7 +1060,7 @@
           "Bid Opening Date"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.652Z",
+      "observedAt": "2026-12-21T22:35:59.125Z",
       "evidenceHash": "c093e30bcba98ba8104d21aeb57195a6187c74d780c5d845bcc7a73d24c87ed2"
     },
     {
@@ -1120,7 +1120,7 @@
           "07-Jan-2027 03:30 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.652Z",
+      "observedAt": "2026-12-21T22:35:59.126Z",
       "evidenceHash": "5f9d161fc0601f5bb48b6400644c6b8974a6c56977a8994462e17a091e8d9351"
     },
     {
@@ -1143,7 +1143,7 @@
           "07-Jan-2027 04:00 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.126Z",
       "evidenceHash": "fc39c3439903071315a743afad852e24ff4276a9f525c7579ed1f119191747ad"
     },
     {
@@ -1166,7 +1166,7 @@
           "29-Dec-2026 03:30 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.126Z",
       "evidenceHash": "a2ae0eb2e360bdf452de2a7a3bd5e94f3ae823ba536dda73cda594535db40ffb"
     },
     {
@@ -1189,7 +1189,7 @@
           "29-Dec-2026 03:30 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.126Z",
       "evidenceHash": "7a21300294a5b68814f5b173ff2d01fbf8aeb2d548d05d7df128755b9c399cb2"
     },
     {
@@ -1212,7 +1212,7 @@
           "18-Jan-2027 05:30 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.126Z",
       "evidenceHash": "2956085b84260cbc93a4c5102f9d3b7abf355edd5d51a84f8f8c1bd1d5684f23"
     },
     {
@@ -1235,7 +1235,7 @@
           "30-Dec-2026 04:00 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.126Z",
       "evidenceHash": "cbd5492eb9e0995ef59756921fc3dfeb22adf5f82c0e43ed802a1cc29e860ee6"
     },
     {
@@ -1258,7 +1258,7 @@
           "01-Feb-2027 03:00 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.126Z",
       "evidenceHash": "d3be888931e2406fa808c36012fdb658b2cc1ec3f22ede6dda792ee9732f2127"
     },
     {
@@ -1281,7 +1281,7 @@
           "04-Jan-2027 04:00 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.126Z",
       "evidenceHash": "6bfa8f820ba57972fb36660cb4116f16dcb8b6e7ef09fac4d6a00a4cbf23f4ea"
     },
     {
@@ -1304,7 +1304,7 @@
           "29-Dec-2026 03:30 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.127Z",
       "evidenceHash": "382d3513ce8086fa636909ada5585cc2aaffffff6bc615f7c002c14820013bf4"
     },
     {
@@ -1327,7 +1327,7 @@
           "29-Dec-2026 03:00 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.127Z",
       "evidenceHash": "0f3aa38d72039d45cf066b82969f2a03fafa7b071aa06e9e6e84005d181aa0d7"
     },
     {
@@ -1350,7 +1350,7 @@
           "07-Jan-2027 03:30 PM"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.127Z",
       "evidenceHash": "c9ebc5cf6cb3473bf273b6ab761e8316a7f9d587512700741cf04151362225a7"
     },
     {
@@ -1370,7 +1370,7 @@
           "More..."
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.127Z",
       "evidenceHash": "0773af26443e6f32d109781f1ca4093fabf7959ffe67e36973702902e2e4730d"
     },
     {
@@ -1393,7 +1393,7 @@
           ""
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.127Z",
       "evidenceHash": "ea1073301c4d03debbee04fe13118cc6319eb9620daa87f23b16d8e6f31957e7"
     },
     {
@@ -1417,7 +1417,7 @@
           "Find My Nodal Officer"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.127Z",
       "evidenceHash": "2bc51614fdeef7c125214c3a9dce0af2d01b26eb7ee2a9b3f8455f03e598e066"
     },
     {
@@ -1440,7 +1440,7 @@
           "Find My Nodal Officer"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.127Z",
       "evidenceHash": "3556a6a329c6064defc91d847bd73bc59c062bbd4884912c7e607bde40333119"
     },
     {
@@ -1462,7 +1462,7 @@
           "Find My Nodal Officer"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.128Z",
       "evidenceHash": "108b21af296ddb893fc78c202f2687c7c8030c2b72860255f1a9b75dbf2fa998"
     },
     {
@@ -1488,7 +1488,7 @@
           "Advanced Search"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.653Z",
+      "observedAt": "2026-12-21T22:35:59.128Z",
       "evidenceHash": "2c0d16e58bf57afa1c1d7ac558b21fe536c9850eb8506177635b501eb3366228"
     },
     {
@@ -1513,7 +1513,7 @@
           "Advanced Search"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.654Z",
+      "observedAt": "2026-12-21T22:35:59.128Z",
       "evidenceHash": "3cfa219b95cc308514f96d08949e26b3879505e6075e2880c01e101b6ee7def8"
     },
     {
@@ -1536,7 +1536,7 @@
           "Advanced Search"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.654Z",
+      "observedAt": "2026-12-21T22:35:59.128Z",
       "evidenceHash": "3acb203d3dfdfa399639bc549e52fcb61a2538e0114fe1fbfa5a833a9a2bdf9f"
     },
     {
@@ -1558,7 +1558,7 @@
           "FAQ Feedback"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.654Z",
+      "observedAt": "2026-12-21T22:35:59.128Z",
       "evidenceHash": "ae93373e1740f173638f3eae6ac3a9275926ee8b93a456133ba5f8b38c27e708"
     },
     {
@@ -1578,7 +1578,7 @@
           "FAQ Feedback"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.654Z",
+      "observedAt": "2026-12-21T22:35:59.128Z",
       "evidenceHash": "ec827a12ff77b7353dc1e9e60cc289aa7af9c64f1a888a784d42ac09221fb38b"
     },
     {
@@ -1604,7 +1604,7 @@
           "Portal policies"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.654Z",
+      "observedAt": "2026-12-21T22:35:59.129Z",
       "evidenceHash": "4a73b5306dc876688ba860e2f4aae6ebc8b21194996d7a8338cd68c19d2a726f"
     },
     {
@@ -1627,7 +1627,7 @@
           "Portal policies"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.654Z",
+      "observedAt": "2026-12-21T22:35:59.129Z",
       "evidenceHash": "7ce3b1dffecda50dd9d7267e228b2bf82616f8449aa09c400d81ab0020cb2438"
     },
     {
@@ -1649,7 +1649,7 @@
           "Portal policies"
         ]
       },
-      "observedAt": "2026-12-21T15:03:11.654Z",
+      "observedAt": "2026-12-21T22:35:59.129Z",
       "evidenceHash": "14388338c69526ab2f59cbc9567af7792ad041237c915087c9a02d4538dd87eb"
     },
     {
@@ -1665,7 +1665,7 @@
       "raw": {
         "reportId": "125890"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "1e0f2a1195ff2273c5b1cec99c562e31271565c50050a480da7d91b3355c5448"
     },
     {
@@ -1681,7 +1681,7 @@
       "raw": {
         "reportId": "125887"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "9e179288fd8029ae033af4d9c6e5d65ddd2f059d69672297b10dec589fec0298"
     },
     {
@@ -1697,7 +1697,7 @@
       "raw": {
         "reportId": "125886"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "a505f0c30d7eb8b2cb3718f7ed06a9ef048e97c9016ed63755f2bd4ce8008f45"
     },
     {
@@ -1713,7 +1713,7 @@
       "raw": {
         "reportId": "125868"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "205794a80943bd3635a7bc223d41a01e470561532645d8edd03b5608b457d741"
     },
     {
@@ -1729,7 +1729,7 @@
       "raw": {
         "reportId": "125867"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "215392ea4c81c34f5d3fe8bf31c93b8ebc0cb07f14330f6fa46a93e2376f426d"
     },
     {
@@ -1745,7 +1745,7 @@
       "raw": {
         "reportId": "125866"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "2b9e8dcf147e57d20c4bc88513325ff7c8c7309a6f43aa854cb8c4ecaabf1450"
     },
     {
@@ -1761,7 +1761,7 @@
       "raw": {
         "reportId": "125865"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "0605c461b02234747dff27b36ef2783e360c07362a502725da31958a587136ca"
     },
     {
@@ -1777,7 +1777,7 @@
       "raw": {
         "reportId": "125864"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "4bb95320e26107bdb0fc5265d3b7ea2779c0b9a478e22e3bec06b37c68274513"
     },
     {
@@ -1793,7 +1793,7 @@
       "raw": {
         "reportId": "125863"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "f959bd70025a2e007144679aa3f830a11c8b440ddd618f5534865ab37593d1a1"
     },
     {
@@ -1809,7 +1809,7 @@
       "raw": {
         "reportId": "125861"
       },
-      "observedAt": "2026-12-21T15:03:11.865Z",
+      "observedAt": "2026-12-21T22:35:59.166Z",
       "evidenceHash": "92db0c14f24e424b97741f220843d6a9548ebcb95ca69aa97d1fc722edb6e452"
     },
     {
@@ -1822,7 +1822,7 @@
       "state": "procured",
       "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Estate%20Department/Docs/Flashlight.pdf",
       "geographicPrecision": "unknown",
-      "observedAt": "2026-12-21T15:03:13.139Z",
+      "observedAt": "2026-12-21T22:36:00.198Z",
       "evidenceHash": "81dfe8e5c03a24c4ce4fd8b93e3c1da8c09a7249130ef659e65f6c7b7f51cf9c"
     },
     {
@@ -1835,7 +1835,7 @@
       "state": "procured",
       "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/SWM/SWM_8000120999_211226.pdf",
       "geographicPrecision": "unknown",
-      "observedAt": "2026-12-21T15:03:13.142Z",
+      "observedAt": "2026-12-21T22:36:00.201Z",
       "evidenceHash": "dcffe531153ac9b417a74f092337e240a2e6591745b7cc22e46363a229c361b6"
     },
     {
@@ -1848,7 +1848,7 @@
       "state": "procured",
       "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Tenders-New/SWM/SWM_8000120999_1_211226.pdf",
       "geographicPrecision": "unknown",
-      "observedAt": "2026-12-21T15:03:13.142Z",
+      "observedAt": "2026-12-21T22:36:00.201Z",
       "evidenceHash": "4ca75329aa16252765908cd2c12d7c000d1e936357a7d0df358435f6dd7695c5"
     },
     {
@@ -1867,7 +1867,7 @@
         "anchorText": "Documents",
         "rowText": ""
       },
-      "observedAt": "2026-12-21T15:03:45.278Z",
+      "observedAt": "2026-12-21T22:36:32.960Z",
       "evidenceHash": "61bd51e18f1d42812bd6bab3510326a0780d9cf2164adb00f40f68d4d1cf50ea"
     },
     {
@@ -1886,7 +1886,7 @@
         "anchorText": "View",
         "rowText": "Publication No. 1 Accessible Version : View(330 KB)"
       },
-      "observedAt": "2026-12-21T15:03:45.281Z",
+      "observedAt": "2026-12-21T22:36:32.965Z",
       "evidenceHash": "98f3a0159d1595bd610aabdace02baf1875122e0884269c103c9977b31e9a80b"
     },
     {
@@ -1905,7 +1905,7 @@
         "anchorText": "View",
         "rowText": "Publication No. 2 Accounts and Treasury Accessible Version : View(3 MB)"
       },
-      "observedAt": "2026-12-21T15:03:45.282Z",
+      "observedAt": "2026-12-21T22:36:32.965Z",
       "evidenceHash": "b1791c4a12ac45b5d3726a54a05e19dde256ce9c9dc45dd70872b977b2f12ac9"
     },
     {
@@ -1924,7 +1924,7 @@
         "anchorText": "View",
         "rowText": "Publication No. 3 Goods and Services Tax Accessible Version : View(646 KB)"
       },
-      "observedAt": "2026-12-21T15:03:45.282Z",
+      "observedAt": "2026-12-21T22:36:32.965Z",
       "evidenceHash": "fbf3ae269903440d20a249b74266c279ced57a709416fc163780e2c03573cb82"
     },
     {
@@ -1943,7 +1943,7 @@
         "anchorText": "View",
         "rowText": "Publication 4 State Lottery Directorate Accessible Version : View(805 KB)"
       },
-      "observedAt": "2026-12-21T15:03:45.282Z",
+      "observedAt": "2026-12-21T22:36:32.965Z",
       "evidenceHash": "0027879964af3f69f2d2582ac47fe73307a3dde2c4f63345a55da18dafbc1b36"
     },
     {
@@ -1962,7 +1962,7 @@
         "anchorText": "View",
         "rowText": "प्रकाशन क्रमांक ५ विमा संचालनालय Accessible Version : View(665 KB)"
       },
-      "observedAt": "2026-12-21T15:03:45.282Z",
+      "observedAt": "2026-12-21T22:36:32.965Z",
       "evidenceHash": "6036def264788f186d220882b274916aebc13797634d1f560852dfe9f5cdf074"
     },
     {
@@ -1981,7 +1981,7 @@
         "anchorText": "View",
         "rowText": "Publication No. 6 Local Fund Accessible Version : View(303 KB)"
       },
-      "observedAt": "2026-12-21T15:03:45.282Z",
+      "observedAt": "2026-12-21T22:36:32.965Z",
       "evidenceHash": "e7e268a27220a9291a1a620f5a490ff29fab8e01e68580c643c58a8d6aeb33c0"
     },
     {
@@ -1999,7 +1999,7 @@
         "contentType": "application/pdf",
         "httpStatus": 206
       },
-      "observedAt": "2026-12-21T15:03:44.016Z",
+      "observedAt": "2026-12-21T22:36:32.807Z",
       "evidenceHash": "3a9c2f50401ae3f034ea6b049b944ab96ff6cb974f500110ddc6efc5fcae43a2"
     }
   ],
